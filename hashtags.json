@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -92,7 +92,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -147,7 +147,7 @@
     "tag": "Korean Peninsula Tensions",
     "tag_cn": "朝鲜半岛局势",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "朝韩紧张",
       "朝鲜导弹试射",
@@ -202,14 +202,14 @@
     "tag": "DRC Ebola Outbreak",
     "tag_cn": "刚果埃博拉疫情",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "刚果金埃博拉",
       "DR Congo Ebola",
       "DRC Ebola epidemic"
     ],
-    "desc": "Ebola outbreak declared in DR Congo on May 15, 2026; WHO declared an international emergency May 17. By November 20, 11,762 cases and 5,775 deaths were recorded in eight provinces, with imported cases in Kenya and Nigeria. No approved vaccine.",
-    "desc_cn": "2026年5月15日刚果（金）宣布暴发布恩迪布焦型埃博拉疫情，5月17日世卫组织宣布为国际关注的突发公共卫生事件。截至11月20日累计确诊11762例、死亡5775例，波及8省。无获批疫苗或疗法，为史上第二大埃博拉疫情。"
+    "desc": "Ebola outbreak declared in DR Congo on May 15, 2026; WHO declared an international emergency May 17. By November 29, 12,254 cases and 6,025 deaths were recorded in eight provinces, with imported cases in Kenya and Nigeria. No approved vaccine.",
+    "desc_cn": "2026年5月15日刚果（金）宣布暴发布恩迪布焦型埃博拉疫情，5月17日世卫组织宣布为国际关注的突发公共卫生事件。截至11月29日累计确诊12254例、死亡6025例，波及8省。无获批疫苗或疗法，为史上第二大埃博拉疫情。"
   },
   {
     "tag_id": 14,
@@ -810,7 +810,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1861,7 +1861,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-11-30",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2206,5 +2206,20 @@
     ],
     "desc": "A US federal jury in November 2026 found Huawei guilty on 10 of 12 charges, including conspiracy to steal trade secrets and fraud, while acquitting it of racketeering - a landmark in US-China tech disputes after a months-long trial.",
     "desc_cn": "2026年11月美国联邦陪审团裁定华为12项指控中10项成立，含共谋窃取商业机密与欺诈，敲诈勒索不成立。裁决历经数月审理，成为中美科技与法律争端的标志性事件。"
+  },
+  {
+    "tag_id": 137,
+    "tag": "Spain General Election",
+    "tag_cn": "西班牙大选",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "synonyms": [
+      "Spain election 2026",
+      "Spanish election",
+      "西班牙议会选举",
+      "人民党胜选"
+    ],
+    "desc": "Spain's parliamentary election held November 29, 2026. The conservative People's Party won the most seats but not a majority, ending eight years of Socialist government under Pedro Sánchez and requiring support from the far-right Vox to govern.",
+    "desc_cn": "西班牙于2026年11月29日举行议会选举。右翼人民党获最多议席但未过半，结束桑切斯领导的工人社会党八年执政，并需极右翼呼声党支持组阁。"
   }
 ]
