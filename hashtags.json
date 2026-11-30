@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -147,7 +147,7 @@
     "tag": "Korean Peninsula Tensions",
     "tag_cn": "朝鲜半岛局势",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "朝韩紧张",
       "朝鲜导弹试射",
@@ -202,7 +202,7 @@
     "tag": "DRC Ebola Outbreak",
     "tag_cn": "刚果埃博拉疫情",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "刚果金埃博拉",
       "DR Congo Ebola",
@@ -1861,7 +1861,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2212,7 +2212,7 @@
     "tag": "Spain General Election",
     "tag_cn": "西班牙大选",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "synonyms": [
       "Spain election 2026",
       "Spanish election",
