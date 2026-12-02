@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,8 +40,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,695 dead by November 14, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年11月14日加沙累计死亡74695人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,808 dead by December 2, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月2日加沙累计死亡74808人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -1715,7 +1715,7 @@
     "tag": "West Bank Settler Violence",
     "tag_cn": "约旦河西岸定居者暴力",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-10-23",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "以色列定居者袭击外交官",
       "约旦河西岸定居者袭击",
@@ -1724,8 +1724,8 @@
       "橄榄收获季袭击",
       "olive harvest attacks"
     ],
-    "desc": "Violence by Israeli settlers against Palestinians in the occupied West Bank. On October 17, 2026, masked settlers attacked a European diplomatic delegation, including the Belgian consul-general and French and Polish envoys, during the olive harvest.",
-    "desc_cn": "以色列定居者在约旦河西岸对巴勒斯坦人实施的暴力。2026年10月17日，法国、比利时、波兰外交官在橄榄收获活动期间遭蒙面定居者袭击，一名法国市长被殴打。"
+    "desc": "Violence by Israeli settlers against Palestinians in the occupied West Bank. On October 17, 2026, masked settlers attacked European diplomats during the olive harvest. In early December, settlers firebombed churches near Ramallah, drawing papal condemnation.",
+    "desc_cn": "以色列定居者在约旦河西岸对巴勒斯坦人实施的暴力。2026年10月17日，法国、比利时、波兰外交官在橄榄收获期间遭蒙面定居者袭击。12月初定居者纵火袭击拉姆安拉附近教堂，教皇予以谴责。"
   },
   {
     "tag_id": 111,
@@ -2212,7 +2212,7 @@
     "tag": "Spain General Election",
     "tag_cn": "西班牙大选",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "Spain election 2026",
       "Spanish election",
@@ -2227,7 +2227,7 @@
     "tag": "Kim Jong Un Visit",
     "tag_cn": "金正恩访华",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-03",
     "synonyms": [
       "金正恩访问中国",
       "金正恩应邀访华",
@@ -2236,5 +2236,20 @@
     ],
     "desc": "North Korean leader Kim Jong Un arrived in Beijing by armored train on Dec 1, 2026, at Xi Jinping's invitation, for the first state-level visit by a North Korean leader to China in more than four decades, weeks after bypassing outreach from Trump.",
     "desc_cn": "朝鲜领导人金正恩应习近平邀请，于2026年12月1日乘装甲专列抵达北京，进行40多年来朝鲜领导人首次对中国国事访问。"
+  },
+  {
+    "tag_id": 139,
+    "tag": "Warren Buffett Dies",
+    "tag_cn": "巴菲特去世",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "synonyms": [
+      "Buffett dies",
+      "Warren Buffett death",
+      "巴菲特逝世",
+      "股神巴菲特去世"
+    ],
+    "desc": "Warren Buffett, Berkshire Hathaway's chairman emeritus and a legendary value investor, died on December 1, 2026, at age 96. Known as the 'Oracle of Omaha,' he built a roughly $160 billion fortune and pledged over 99% of it to philanthropy.",
+    "desc_cn": "伯克希尔-哈撒韦荣誉主席、传奇价值投资者沃伦·巴菲特于2026年12月1日去世，享年96岁。他因长期价值投资被誉为“奥马哈先知”，累积约1600亿美元财富，并承诺捐出99%以上。"
   }
 ]
