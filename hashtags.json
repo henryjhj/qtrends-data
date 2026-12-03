@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -92,14 +92,15 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
       "Hormuz closure",
       "Strait of Hormuz closure",
       "霍尔木兹船只遇袭",
-      "Hormuz ship attacks"
+      "Hormuz ship attacks",
+      "Strait of Hormuz blockade"
     ],
     "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; two supertankers hit mines on Oct 23 and two more on Nov 1 and Nov 14.",
     "desc_cn": "2026年2月28日美以打击伊朗后，伊朗宣布封锁霍尔木兹海峡（约占全球五分之一石油贸易通道），能源供应受冲击。4月7日停火后通航部分恢复，7月战事重燃后伊朗再度封锁；10月23日两艘超级油轮触雷，11月1日和14日又各有两艘油轮触雷。"
@@ -311,7 +312,7 @@
     "tag": "Nepal Tibet Floods",
     "tag_cn": "尼泊尔特大洪灾",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-09-19",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "尼泊尔洪灾",
       "西藏洪灾",
@@ -324,8 +325,8 @@
       "Nepal floods",
       "Tibet floods"
     ],
-    "desc": "Flash floods and debris flows that destroyed Gyirong Port and hit settlements along the China–Nepal border from August 26, 2026. Nepal reported 1,454 dead and 4,718 missing as of September 26; Tibet, 43 dead and 519 missing as of September 16.",
-    "desc_cn": "2026年8月26日起突发山洪与泥石流冲毁中尼边境吉隆口岸及沿线多处村镇。截至9月26日尼泊尔确认1454人死亡、4718人失踪；截至9月16日西藏43人死亡、519人失踪。"
+    "desc": "Flash floods and debris flows destroyed Gyirong Port and hit China–Nepal border settlements from August 26, 2026. Nepal reported 1,454 dead and 4,718 missing by September 26; on December 3 it declared all 3,915 still missing dead. Tibet: 43 dead and 519 missing as of September 16.",
+    "desc_cn": "2026年8月26日起突发山洪与泥石流冲毁中尼边境吉隆口岸及沿线村镇。截至9月26日尼泊尔确认1454人死亡、4718人失踪；12月3日宣布失踪的3915人全部遇难。西藏43人死亡、519人失踪。"
   },
   {
     "tag_id": 21,
@@ -720,15 +721,16 @@
     "tag": "Super El Nino",
     "tag_cn": "超级厄尔尼诺",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "超强厄尔尼诺",
       "东南亚雾霾",
       "Supersized El Nino",
-      "SE Asia toxic wildfire haze"
+      "SE Asia toxic wildfire haze",
+      "Strongest El Nino"
     ],
-    "desc": "Warm phase of the ENSO climate cycle. In September 2026 the UN warned that the current event is on track to be the strongest on record and almost certain to last into 2027; it has fueled toxic wildfire haze across Southeast Asia.",
-    "desc_cn": "厄尔尼诺是ENSO气候循环的暖位相。2026年9月联合国警告本次事件正朝有记录以来最强发展，几乎确定延续至2027年，已引发东南亚大范围有毒野火雾霾。"
+    "desc": "Warm phase of the ENSO climate cycle. On December 3, 2026 the WMO confirmed the current event as the strongest since records began in 1950, peaking in December–January and lasting at least until March 2027; it has fueled toxic wildfire haze across Southeast Asia.",
+    "desc_cn": "厄尔尼诺是ENSO气候循环的暖位相。2026年12月3日世界气象组织确认本次事件为1950年以来最强，12月至次年1月达峰，至少持续至2027年3月，已引发东南亚有毒野火雾霾。"
   },
   {
     "tag_id": 49,
@@ -1985,7 +1987,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -2011,8 +2013,8 @@
       "Jensen Huang reinstated",
       "Nvidia CEO reinstated"
     ],
-    "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned and agreed to testify before Congress on Dec 1. After completing the probe, the board unanimously reinstated him as CEO on November 23.",
-    "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职并同意12月1日赴国会作证；调查结束后，董事会于11月23日一致恢复其CEO职务。"
+    "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned, was reinstated as CEO on November 23, and testified before Congress on December 3, acknowledging that Nvidia chips were being smuggled amid bipartisan calls for further investigation.",
+    "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职，11月23日被董事会恢复CEO职务，12月3日赴国会作证，承认芯片遭走私，两党议员要求继续调查。"
   },
   {
     "tag_id": 125,
@@ -2212,7 +2214,7 @@
     "tag": "Spain General Election",
     "tag_cn": "西班牙大选",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "Spain election 2026",
       "Spanish election",
@@ -2227,7 +2229,7 @@
     "tag": "Kim Jong Un Visit",
     "tag_cn": "金正恩访华",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-04",
     "synonyms": [
       "金正恩访问中国",
       "金正恩应邀访华",
