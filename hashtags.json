@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -92,7 +92,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -871,8 +871,8 @@
       "胡塞袭击吉达港",
       "Saudi Houthi Conflict"
     ],
-    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre; blasts hit Riyadh and the Houthis claimed strikes on Jeddah and Jizan ports on Nov 26. On Nov 27 the Houthis struck the Jizan refinery. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border.",
-    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心；11月26日利雅得传出爆炸声，胡塞称袭击吉达港和吉赞港。胡塞导弹夜袭也门政府军，60名士兵死亡。"
+    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border.",
+    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。"
   },
   {
     "tag_id": 54,
@@ -1987,7 +1987,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-06",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -2011,7 +2011,9 @@
       "英伟达间谍风波",
       "黄仁勋复职",
       "Jensen Huang reinstated",
-      "Nvidia CEO reinstated"
+      "Nvidia CEO reinstated",
+      "黄仁勋参议院听证会",
+      "Jensen Huang Senate hearing"
     ],
     "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned, was reinstated as CEO on November 23, and testified before Congress on December 3, acknowledging that Nvidia chips were being smuggled amid bipartisan calls for further investigation.",
     "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职，11月23日被董事会恢复CEO职务，12月3日赴国会作证，承认芯片遭走私，两党议员要求继续调查。"
@@ -2253,5 +2255,35 @@
     ],
     "desc": "Warren Buffett, Berkshire Hathaway's chairman emeritus and a legendary value investor, died on December 1, 2026, at age 96. Known as the 'Oracle of Omaha,' he built a roughly $160 billion fortune and pledged over 99% of it to philanthropy.",
     "desc_cn": "伯克希尔-哈撒韦荣誉主席、传奇价值投资者沃伦·巴菲特于2026年12月1日去世，享年96岁。他因长期价值投资被誉为“奥马哈先知”，累积约1600亿美元财富，并承诺捐出99%以上。"
+  },
+  {
+    "tag_id": 140,
+    "tag": "Russia Nuclear Center Fire",
+    "tag_cn": "俄罗斯核中心火灾",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "synonyms": [
+      "Sarov nuclear center fire",
+      "VNIIEF explosion",
+      "萨罗夫核中心爆炸",
+      "俄核研究所火灾"
+    ],
+    "desc": "A Dec 3, 2026 fire at Russia's Federal Nuclear Center (VNIIEF) in Sarov killed five employees after a powder charge self-detonated at a munitions production site. Radiation remained normal, with no threat to the public.",
+    "desc_cn": "2026年12月3日晚，俄罗斯下诺夫哥罗德州萨罗夫的俄联邦核中心（全俄实验物理研究所）一处非核弹药生产工段火药自爆引发火灾，5名员工死亡。官方称辐射水平正常，对环境和公共安全无威胁。"
+  },
+  {
+    "tag_id": 141,
+    "tag": "Abby Choi Murder Case",
+    "tag_cn": "蔡天凤谋杀案",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "synonyms": [
+      "蔡天凤案",
+      "蔡天凤案定罪",
+      "Abby Choi verdict",
+      "Abby Choi murder conviction"
+    ],
+    "desc": "Hong Kong model Abby Choi was murdered in February 2023, her dismembered remains found in a Tai Po house. On Dec 4, 2026, a High Court jury convicted her ex-husband Alex Kwong, his father and his brother of murder, nearly four years later.",
+    "desc_cn": "香港名媛蔡天凤于2023年2月遇害，遗骸在大埔一处住宅被发现。2026年12月4日高等法院陪审团裁定其前夫及前家翁、夫兄三人谋杀罪成，距案发近四年，此案因手法残忍震动香港。"
   }
 ]
