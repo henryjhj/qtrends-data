@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,8 +40,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,812 dead by December 5, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月5日加沙累计死亡74812人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,818 dead by December 7, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月7日加沙累计死亡74818人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -92,7 +92,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -102,8 +102,8 @@
       "Hormuz ship attacks",
       "Strait of Hormuz blockade"
     ],
-    "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; two supertankers hit mines on Oct 23 and two more on Nov 1 and Nov 14.",
-    "desc_cn": "2026年2月28日美以打击伊朗后，伊朗宣布封锁霍尔木兹海峡（约占全球五分之一石油贸易通道），能源供应受冲击。4月7日停火后通航部分恢复，7月战事重燃后伊朗再度封锁；10月23日两艘超级油轮触雷，11月1日和14日又各有两艘油轮触雷。"
+    "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; tankers hit mines in October–November. On Dec 6–7 five tankers were reported ablaze and an LNG carrier was hit.",
+    "desc_cn": "2026年2月28日美以打击伊朗后，伊朗宣布封锁霍尔木兹海峡（约占全球五分之一石油贸易通道）。4月停火后部分恢复，7月战事重燃后再封；10月至11月多艘油轮触雷。12月6日至7日五艘油轮起火，一艘液化天然气船遇袭。"
   },
   {
     "tag_id": 6,
@@ -437,7 +437,7 @@
     "tag": "Crypto Market",
     "tag_cn": "加密货币市场",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-09-03",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "比特币牛市",
       "加密牛市",
@@ -1863,7 +1863,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -1884,7 +1884,9 @@
       "Israel coalition bargaining",
       "以色列组阁博弈",
       "Israel political deadlock",
-      "以色列政治僵局"
+      "以色列政治僵局",
+      "埃森科特组阁",
+      "Eisenkot forms government"
     ],
     "desc": "Israel's parliamentary election of October 27, 2026 gave Prime Minister Benjamin Netanyahu's bloc 53 of 120 Knesset seats, Gadi Eisenkot's opposition 48 and Arab parties 19; turnout was the highest since 1999. On Nov 26 two parties reached a coalition deal. On Dec 6 Eisenkot told President Herzog he had formed the 38th government, paving the way to oust Netanyahu; a Knesset confidence vote is pending.",
     "desc_cn": "2026年10月27日以色列举行第26届议会选举，改选全部120席。最终计票内塔尼亚胡右翼阵营53席、埃森科特反对派48席、阿拉伯裔政党19席，均未过半，组阁谈判启动，投票率创1999年以来新高。11月26日两党达成组阁协议。12月6日埃森科特向总统赫尔佐格宣布成功组建第38届政府，有望取代内塔尼亚胡，尚待议会信任投票。"
@@ -1987,7 +1989,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -2118,7 +2120,7 @@
     "tag": "ICJ Rohingya Genocide Ruling",
     "tag_cn": "国际法院罗兴亚裁决",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "缅甸种族灭绝裁决",
       "Myanmar genocide ruling",
@@ -2261,7 +2263,7 @@
     "tag": "Russia Nuclear Center Fire",
     "tag_cn": "俄罗斯核中心火灾",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "Sarov nuclear center fire",
       "VNIIEF explosion",
@@ -2276,14 +2278,14 @@
     "tag": "Abby Choi Murder Case",
     "tag_cn": "蔡天凤谋杀案",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "synonyms": [
       "蔡天凤案",
       "蔡天凤案定罪",
       "Abby Choi verdict",
       "Abby Choi murder conviction"
     ],
-    "desc": "Hong Kong model Abby Choi was murdered in February 2023, her dismembered remains found in a Tai Po house. On Dec 4, 2026, a High Court jury convicted her ex-husband Alex Kwong, his father and his brother of murder, nearly four years later.",
-    "desc_cn": "香港名媛蔡天凤于2023年2月遇害，遗骸在大埔一处住宅被发现。2026年12月4日高等法院陪审团裁定其前夫及前家翁、夫兄三人谋杀罪成，距案发近四年，此案因手法残忍震动香港。"
+    "desc": "Hong Kong model Abby Choi was murdered in February 2023, her dismembered remains found in a Tai Po house. On Dec 4, 2026, a High Court jury convicted her ex-husband Alex Kwong, his father and his brother of murder four years later; all three were sentenced to life imprisonment.",
+    "desc_cn": "香港名媛蔡天凤于2023年2月遇害，遗骸在大埔一处住宅被发现。2026年12月4日高等法院陪审团裁定其前夫及前家翁、夫兄三人谋杀罪成，距案发近四年，此案因手法残忍震动香港，三人均被判终身监禁。"
   }
 ]
