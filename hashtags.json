@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -737,7 +737,7 @@
     "tag": "Germany Far-right Rise",
     "tag_cn": "德国极右翼崛起",
     "first_seen": "2026-09-07",
-    "last_seen": "2026-09-24",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "德国极右翼胜选",
       "AfD州选胜利",
@@ -745,8 +745,8 @@
       "Germany far-right election",
       "选择党胜选"
     ],
-    "desc": "Alternative for Germany (AfD), a far-right party founded in 2013. In September 2026 it won state elections in Saxony-Anhalt (about 44%) and Mecklenburg-Vorpommern (38.2%), the first state-election wins by a far-right party in postwar Germany.",
-    "desc_cn": "德国选择党（AfD）为2013年成立的极右翼政党。2026年9月接连赢得萨克森-安哈尔特州（约44%）和梅克伦堡-前波美拉尼亚州（38.2%）选举，为二战后极右翼政党首次赢得德国州选举。"
+    "desc": "Alternative for Germany (AfD), founded in 2013, won Saxony-Anhalt and Mecklenburg-Vorpommern state elections in Sept 2026. On Dec 8 Ulrich Siegmund became Saxony-Anhalt premier, the first far-right state leader since WWII.",
+    "desc_cn": "德国选择党（AfD）为2013年成立的极右翼政党。2026年9月赢得萨克森-安哈尔特州和梅克伦堡-前波美拉尼亚州选举。12月8日该党候选人西格蒙德当选萨安州州长，成为二战后首位极右翼州长。"
   },
   {
     "tag_id": 50,
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1134,12 +1134,14 @@
     "tag": "Trump Tariffs",
     "tag_cn": "特朗普关税",
     "first_seen": "2026-09-23",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "特朗普关税政策",
       "美国关税",
       "US import tariffs",
-      "trade tariff policy"
+      "trade tariff policy",
+      "特朗普对华80%关税",
+      "Trump 80% China tariffs"
     ],
     "desc": "Tariffs imposed by the Trump administration on trading partners worldwide, including China, Canada and the EU, beginning with the April 2, 2025 “Liberation Day” reciprocal tariffs and prompting retaliation, negotiations and price effects. Nov 2026: 301 tariffs hit 14 economies.",
     "desc_cn": "特朗普政府对全球贸易伙伴（含中国、加拿大、欧盟）征收的关税，始于2025年4月2日“解放日”对等关税，引发各国反制与谈判，并影响物价与企业经营。"
@@ -1989,7 +1991,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -2263,7 +2265,7 @@
     "tag": "Russia Nuclear Center Fire",
     "tag_cn": "俄罗斯核中心火灾",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "Sarov nuclear center fire",
       "VNIIEF explosion",
@@ -2278,7 +2280,7 @@
     "tag": "Abby Choi Murder Case",
     "tag_cn": "蔡天凤谋杀案",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-09",
     "synonyms": [
       "蔡天凤案",
       "蔡天凤案定罪",
