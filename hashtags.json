@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -92,7 +92,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-10",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -812,18 +812,18 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "synonyms": [
       "胡塞武装进攻",
-      "红海航运危机"
+      "红海航运危机",
       "Houthi Red Sea offensive",
       "Yemen Houthi conflict",
       "Red Sea shipping crisis",
       "胡塞袭击沙特军事基地",
       "Houthi attack Saudi base"
     ],
-    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border.",
-    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。"
+    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage.",
+    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。"
   },
   {
     "tag_id": 54,
@@ -1134,7 +1134,7 @@
     "tag": "AI Security",
     "tag_cn": "AI安全",
     "first_seen": "2026-09-24",
-    "last_seen": "2026-10-28",
+    "last_seen": "2026-12-10",
     "synonyms": [
       "AI安全",
       "人工智能安全",
@@ -2244,5 +2244,33 @@
   {
     "tag_id": 142,
     "tag": "Liang Beaten to Death",
-    "tag_cn": "梁杰财被殴致死"
+    "tag_cn": "梁杰财被殴致死",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
+    "synonyms": [
+      "Liang Jiecai",
+      "梁杰才",
+      "纽约地铁华人厨师遇袭",
+      "Brooklyn subway attack",
+      "华人厨师纽约地铁遇害"
+    ],
+    "desc": "Liang Jiecai (Jacky), a 42-year-old Chinese chef in Brooklyn, New York, was chased and beaten by three juveniles on a subway train in Borough Park on November 25, 2026. He died of blunt-force head injuries on December 4, and the death was ruled a homicide. Suspects aged 17, 15 and 12 were arrested, with the eldest charged with second-degree murder.",
+    "desc_cn": "梁杰财（音译，Jacky，又名梁杰才），42岁，纽约布鲁克林一名粤菜馆华人厨师。2026年11月25日晚下班乘地铁回家时在Borough Park站遭三名青少年围殴，12月4日因头部钝器伤不治身亡，法医裁定为他杀。三名嫌犯（17、15、12岁）被捕，主嫌控罪被升级为二级谋杀。"
+  },
+  {
+    "tag_id": 143,
+    "tag": "Colombia Presidential Attack",
+    "tag_cn": "哥伦比亚总统遇袭",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "synonyms": [
+      "Colombia drone attack",
+      "Pasto drone attack",
+      "哥伦比亚总统恐袭",
+      "De la Espriella attack",
+      "哥伦比亚无人机袭击"
+    ],
+    "desc": "On December 9, 2026, a drone attack apparently targeting the helicopter of Colombian President Abelardo de la Espriella struck a house in Pasto, Nariño Department. A woman was killed and a man was critically injured, while the president was unharmed. Authorities opened an investigation.",
+    "desc_cn": "2026年12月9日，哥伦比亚总统德拉埃斯普列亚的直升机疑遭无人机袭击，爆炸物击中纳里尼奥省帕斯托市一处民宅，造成一名女性死亡、一名男性重伤，总统本人未受伤。当局已就袭击展开调查。"
+  }
 ]
