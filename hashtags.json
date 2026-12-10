@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -366,7 +366,7 @@
     "tag": "Fed Interest Rate Policy",
     "tag_cn": "美联储利率政策",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "美联储降息",
       "美联储加息",
@@ -376,8 +376,8 @@
       "Federal Reserve easing",
       "Federal Reserve monetary policy"
     ],
-    "desc": "The US central bank steers policy through the federal funds target range. After a December 2025 cut to 3.50–3.75%, rates held for nine months; on September 16, 2026 the Fed raised them 25 basis points to 3.75–4.00%, its first hike since July 2023.",
-    "desc_cn": "美国央行通过联邦基金利率目标区间实施货币政策。2025年12月降息至3.50–3.75%后按兵不动，2026年9月16日加息25个基点至3.75–4.00%，为2023年7月以来首次加息。"
+    "desc": "The US central bank steers policy through the federal funds target range. After a December 2025 cut to 3.50–3.75%, rates held for nine months. The Fed's September 16, 2026 hike to 3.75–4.00% was its first since July 2023; it raised rates another 25 basis points on December 9 to 4.00–4.25%.",
+    "desc_cn": "美国央行通过联邦基金利率目标区间实施货币政策。2025年12月降至3.50–3.75%，2026年9月16日加息25个基点至3.75–4.00%，为2023年7月以来首次加息；12月9日加息25个基点至4.00–4.25%。"
   },
   {
     "tag_id": 24,
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1649,7 +1649,7 @@
     "tag": "Global Stock Market Selloff",
     "tag_cn": "全球股市抛售",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "全球股市暴跌",
       "韩国股市熔断",
@@ -1662,8 +1662,8 @@
       "AI regulation selloff",
       "AI监管抛售"
     ],
-    "desc": "Sharp selloffs in global equities in Oct-Nov 2026, led by AI and tech shares. On October 15 South Korea's KOSPI fell over 7%, triggering a circuit breaker; on November 5 the S&P 500 fell 4.4% and Nasdaq 5.5%; on November 20 the Nasdaq fell 5.3%, wiping out its 2026 gains.",
-    "desc_cn": "2026年10月至11月全球股市多轮暴跌，AI与科技股领跌。10月15日韩国KOSPI跌逾7%触发熔断；11月5日标普500跌4.4%、纳指跌5.5%；11月20日纳指再跌5.3%，年内涨幅尽失。"
+    "desc": "Global equity selloffs in Oct-Dec 2026, led by AI and tech shares. On Oct 15 South Korea's KOSPI fell over 7%, triggering a circuit breaker; on Nov 5 the S&P 500 fell 4.4% and Nasdaq 5.5%; on Nov 20 Nasdaq fell 5.3%, erasing 2026 gains. On Dec 10 the Dow fell 1,587 points amid rate-hike and AI concerns.",
+    "desc_cn": "2026年10至12月全球股市暴跌，AI与科技股领跌。10月15日KOSPI跌逾7%触发熔断；11月5日标普500跌4.4%、纳指跌5.5%；11月20日纳指跌5.3%，年内涨幅尽失；12月10日道指跌1587点，加息与AI担忧施压。"
   },
   {
     "tag_id": 110,
@@ -1816,7 +1816,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -1841,8 +1841,8 @@
       "埃森科特组阁",
       "Eisenkot forms government"
     ],
-    "desc": "Israel's parliamentary election of October 27, 2026 gave Prime Minister Benjamin Netanyahu's bloc 53 of 120 Knesset seats, Gadi Eisenkot's opposition 48 and Arab parties 19; turnout was the highest since 1999. On Nov 26 two parties reached a coalition deal. On Dec 6 Eisenkot told President Herzog he had formed the 38th government, paving the way to oust Netanyahu; a Knesset confidence vote is pending.",
-    "desc_cn": "2026年10月27日以色列举行第26届议会选举，改选全部120席。最终计票内塔尼亚胡右翼阵营53席、埃森科特反对派48席、阿拉伯裔政党19席，均未过半，组阁谈判启动，投票率创1999年以来新高。11月26日两党达成组阁协议。12月6日埃森科特向总统赫尔佐格宣布成功组建第38届政府，有望取代内塔尼亚胡，尚待议会信任投票。"
+    "desc": "Israel's parliamentary election of October 27, 2026 gave Prime Minister Benjamin Netanyahu's bloc 53 of 120 Knesset seats, Gadi Eisenkot's opposition 48 and Arab parties 19; turnout was the highest since 1999. On Nov 26 two parties reached a coalition deal. On Dec 6 Eisenkot told President Herzog he had formed the 38th government. The Knesset approved it on Dec 10, making Eisenkot prime minister and ending Netanyahu's tenure.",
+    "desc_cn": "2026年10月27日以色列举行第26届议会选举，改选全部120席。最终计票内塔尼亚胡右翼阵营53席、埃森科特反对派48席、阿拉伯裔政党19席，均未过半，组阁谈判启动，投票率创1999年以来新高。11月26日两党达成组阁协议。12月6日埃森科特向总统赫尔佐格宣布成功组建第38届政府。12月10日新政府通过议会信任投票，埃森科特出任总理，内塔尼亚胡卸任。"
   },
   {
     "tag_id": 119,
@@ -2246,13 +2246,14 @@
     "tag": "Liang Beaten to Death",
     "tag_cn": "梁杰财被殴致死",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "synonyms": [
       "Liang Jiecai",
       "梁杰才",
       "纽约地铁华人厨师遇袭",
       "Brooklyn subway attack",
-      "华人厨师纽约地铁遇害"
+      "华人厨师纽约地铁遇害",
+      "梁杰才遇害"
     ],
     "desc": "Liang Jiecai (Jacky), a 42-year-old Chinese chef in Brooklyn, New York, was chased and beaten by three juveniles on a subway train in Borough Park on November 25, 2026. He died of blunt-force head injuries on December 4, and the death was ruled a homicide. Suspects aged 17, 15 and 12 were arrested, with the eldest charged with second-degree murder.",
     "desc_cn": "梁杰财（音译，Jacky，又名梁杰才），42岁，纽约布鲁克林一名粤菜馆华人厨师。2026年11月25日晚下班乘地铁回家时在Borough Park站遭三名青少年围殴，12月4日因头部钝器伤不治身亡，法医裁定为他杀。三名嫌犯（17、15、12岁）被捕，主嫌控罪被升级为二级谋杀。"
@@ -2272,5 +2273,20 @@
     ],
     "desc": "On December 9, 2026, a drone attack apparently targeting the helicopter of Colombian President Abelardo de la Espriella struck a house in Pasto, Nariño Department. A woman was killed and a man was critically injured, while the president was unharmed. Authorities opened an investigation.",
     "desc_cn": "2026年12月9日，哥伦比亚总统德拉埃斯普列亚的直升机疑遭无人机袭击，爆炸物击中纳里尼奥省帕斯托市一处民宅，造成一名女性死亡、一名男性重伤，总统本人未受伤。当局已就袭击展开调查。"
+  },
+  {
+    "tag_id": 144,
+    "tag": "UK Eritrea Visa Ban",
+    "tag_cn": "英国对厄签证禁令",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "synonyms": [
+      "UK visitor visa suspension",
+      "Eritrea visa restrictions",
+      "英国暂停厄立特里亚访客签证",
+      "英国对厄签证禁令"
+    ],
+    "desc": "A UK immigration measure announced on December 10, 2026, suspending visitor visas for Eritrean nationals, including tourism, family visits and business trips. The restrictions are intended to secure Eritrea's cooperation with migrant returns and constitute Britain's first visitor-visa suspension covering an entire nationality.",
+    "desc_cn": "英国于2026年12月10日宣布的入境限制措施，暂停向厄立特里亚公民签发涵盖旅游、探亲及商务的访客签证，以促使厄方配合接收遣返移民；这是英国首次针对单一国家实施全覆盖访客签证暂停。"
   }
 ]
