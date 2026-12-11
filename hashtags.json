@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,8 +40,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,818 dead by December 7, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月7日加沙累计死亡74818人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,826 dead by December 11, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月11日加沙累计死亡74826人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -737,7 +737,7 @@
     "tag": "Germany Far-right Rise",
     "tag_cn": "德国极右翼崛起",
     "first_seen": "2026-09-07",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "德国极右翼胜选",
       "AfD州选胜利",
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1816,7 +1816,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2216,7 +2216,7 @@
     "tag": "Russia Nuclear Center Fire",
     "tag_cn": "俄罗斯核中心火灾",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "Sarov nuclear center fire",
       "VNIIEF explosion",
@@ -2246,7 +2246,7 @@
     "tag": "Liang Beaten to Death",
     "tag_cn": "梁杰财被殴致死",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-12",
     "synonyms": [
       "Liang Jiecai",
       "梁杰才",
