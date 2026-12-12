@@ -1,0 +1,626 @@
+{
+  "updated_at": "2026-12-10",
+  "events": [
+    {
+      "id": "top-us-funding-deadline-202612",
+      "category": "Top",
+      "name": {
+        "zh": "美国联邦政府拨款到期",
+        "en": "US Federal Funding Deadline"
+      },
+      "summary": {
+        "zh": "联邦政府临时拨款将于12月11日到期，众议院已通过延长至2027年3月19日的短期拨款案，待参议院通过以避免停摆。",
+        "en": "Federal funding lapses Dec 11 unless the Senate passes the House-approved stopgap extending it to March 19, 2027."
+      },
+      "location": {
+        "zh": "华盛顿，美国",
+        "en": "Washington, D.C., United States"
+      },
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": {
+        "zh": "2026年12月11日",
+        "en": "Dec 11, 2026"
+      },
+      "url": "https://www.congress.gov/"
+    },
+    {
+      "id": "top-g20-miami-202612",
+      "category": "Top",
+      "name": {
+        "zh": "二十国集团（G20）领导人峰会",
+        "en": "G20 Leaders' Summit"
+      },
+      "summary": {
+        "zh": "美国轮值主办，聚焦经济议题；俄方由外长拉夫罗夫率团，乌克兰未获邀请，中美元首能否会晤受关注。",
+        "en": "Hosted by the US with an economic focus; Russia sends Foreign Minister Lavrov, Ukraine is not invited, and a possible Trump–Xi meeting draws attention."
+      },
+      "location": {
+        "zh": "多拉尔（迈阿密附近），美国",
+        "en": "Doral (near Miami), United States"
+      },
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-15",
+      "date_label": {
+        "zh": "2026年12月14–15日",
+        "en": "Dec 14–15, 2026"
+      },
+      "url": "https://www.cityofdoral.com/G20"
+    },
+    {
+      "id": "top-european-council-202612",
+      "category": "Top",
+      "name": {
+        "zh": "欧盟峰会（欧洲理事会）",
+        "en": "European Council Summit"
+      },
+      "summary": {
+        "zh": "欧盟领导人在布鲁塞尔商讨2028–2034年长期预算，并预计确认欧洲央行下任行长人选。",
+        "en": "EU leaders meet to work on the 2028–2034 long-term budget and are expected to confirm the next ECB president."
+      },
+      "location": {
+        "zh": "布鲁塞尔，比利时",
+        "en": "Brussels, Belgium"
+      },
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-18",
+      "date_label": {
+        "zh": "2026年12月17–18日",
+        "en": "Dec 17–18, 2026"
+      },
+      "url": "https://www.consilium.europa.eu/"
+    },
+    {
+      "id": "top-un-secretary-general-202612",
+      "category": "Top",
+      "name": {
+        "zh": "联合国秘书长换届",
+        "en": "UN Secretary-General Succession"
+      },
+      "summary": {
+        "zh": "古特雷斯任期12月31日届满，安理会多轮非正式投票仍未选出继任者，需安理会推荐、联大任命。",
+        "en": "Guterres' term ends Dec 31; after repeated straw polls the Security Council has yet to settle on a successor, who must then be appointed by the General Assembly."
+      },
+      "location": {
+        "zh": "纽约，美国",
+        "en": "New York, United States"
+      },
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": {
+        "zh": "2026年12月31日（任期届满）",
+        "en": "Dec 31, 2026 (term ends)"
+      },
+      "url": "https://www.un.org/"
+    },
+    {
+      "id": "top-us-congress-120th-202701",
+      "category": "Top",
+      "name": {
+        "zh": "美国第120届国会开幕",
+        "en": "120th US Congress Convenes"
+      },
+      "summary": {
+        "zh": "民主党在中期选举中同时夺得参众两院，新国会将选举众议长，杰弗里斯有望成为首位黑人众议长。",
+        "en": "Democrats, who won both chambers in the midterms, take control; the House elects a Speaker, with Hakeem Jeffries poised to become the first Black Speaker."
+      },
+      "location": {
+        "zh": "华盛顿，美国",
+        "en": "Washington, D.C., United States"
+      },
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_label": {
+        "zh": "2027年1月3日",
+        "en": "Jan 3, 2027"
+      },
+      "url": "https://www.congress.gov/"
+    },
+    {
+      "id": "tech-ces-202701",
+      "category": "Tech",
+      "name": {
+        "zh": "国际消费电子展（CES 2027）",
+        "en": "CES 2027"
+      },
+      "summary": {
+        "zh": "全球规模最大的消费电子与科技展会，各大厂商集中发布AI、机器人、芯片等新品。",
+        "en": "The world's largest consumer electronics and tech show, where major companies unveil new AI, robotics and chip products."
+      },
+      "location": {
+        "zh": "拉斯维加斯，美国",
+        "en": "Las Vegas, United States"
+      },
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-09",
+      "date_label": {
+        "zh": "2027年1月6–9日",
+        "en": "Jan 6–9, 2027"
+      },
+      "url": "https://www.ces.tech/"
+    },
+    {
+      "id": "sports-afc-asian-cup-202701",
+      "category": "Sports",
+      "name": {
+        "zh": "亚洲杯足球赛（沙特）",
+        "en": "AFC Asian Cup Saudi Arabia 2027"
+      },
+      "summary": {
+        "zh": "24队参赛，中国队与伊朗、叙利亚、吉尔吉斯斯坦同在C组，1月9日首战伊朗；决赛2月5日在利雅得举行。",
+        "en": "24 teams compete; China are in Group C with Iran, Syria and Kyrgyzstan and open against Iran on Jan 9; the final is on Feb 5 in Riyadh."
+      },
+      "location": {
+        "zh": "利雅得、吉达等地，沙特阿拉伯",
+        "en": "Riyadh, Jeddah and Al Khobar, Saudi Arabia"
+      },
+      "start_date": "2027-01-07",
+      "end_date": "2027-02-05",
+      "date_label": {
+        "zh": "2027年1月7日–2月5日",
+        "en": "Jan 7–Feb 5, 2027"
+      },
+      "url": "https://www.the-afc.com/en/national/afc_asian_cup.html"
+    },
+    {
+      "id": "top-nigeria-election-202701",
+      "category": "Top",
+      "name": {
+        "zh": "尼日利亚总统与国民议会选举",
+        "en": "Nigeria Presidential and National Assembly Elections"
+      },
+      "summary": {
+        "zh": "非洲人口最多的国家选举总统和国民议会，共18名总统候选人，现任总统蒂努布预计寻求连任。",
+        "en": "Africa's most populous nation votes for president and the National Assembly; there are 18 presidential candidates and President Tinubu is expected to seek re-election."
+      },
+      "location": {
+        "zh": "尼日利亚",
+        "en": "Nigeria"
+      },
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_label": {
+        "zh": "2027年1月16日",
+        "en": "Jan 16, 2027"
+      },
+      "url": "https://inecnigeria.org/"
+    },
+    {
+      "id": "sports-australian-open-202701",
+      "category": "Sports",
+      "name": {
+        "zh": "澳大利亚网球公开赛",
+        "en": "Australian Open"
+      },
+      "summary": {
+        "zh": "年度首个网球大满贯赛事，正赛1月17日开打，女单、男单决赛分别在1月30日和31日举行。",
+        "en": "Tennis's first Grand Slam of the year; the main draw starts Jan 17, with the women's and men's finals on Jan 30 and 31."
+      },
+      "location": {
+        "zh": "墨尔本，澳大利亚",
+        "en": "Melbourne, Australia"
+      },
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-31",
+      "date_label": {
+        "zh": "2027年1月17–31日",
+        "en": "Jan 17–31, 2027"
+      },
+      "url": "https://ausopen.com/"
+    },
+    {
+      "id": "top-wef-davos-202701",
+      "category": "Top",
+      "name": {
+        "zh": "世界经济论坛年会（达沃斯论坛）",
+        "en": "World Economic Forum Annual Meeting (Davos)"
+      },
+      "summary": {
+        "zh": "全球政商学界领袖齐聚，人工智能、就业、地缘政治和经济增长预计是核心议题。",
+        "en": "Political, business and academic leaders gather; AI, jobs, geopolitics and economic growth are expected to dominate the agenda."
+      },
+      "location": {
+        "zh": "达沃斯，瑞士",
+        "en": "Davos, Switzerland"
+      },
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-22",
+      "date_label": {
+        "zh": "2027年1月18–22日",
+        "en": "Jan 18–22, 2027"
+      },
+      "url": "https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2027"
+    },
+    {
+      "id": "tech-web-summit-qatar-202701",
+      "category": "Tech",
+      "name": {
+        "zh": "卡塔尔网络峰会（Web Summit Qatar）",
+        "en": "Web Summit Qatar"
+      },
+      "summary": {
+        "zh": "全球性科技与创业大会中东站，科技公司、投资人和政府官员聚首多哈。",
+        "en": "The Middle East edition of the global tech and startup conference, bringing tech firms, investors and officials to Doha."
+      },
+      "location": {
+        "zh": "多哈，卡塔尔",
+        "en": "Doha, Qatar"
+      },
+      "start_date": "2027-01-31",
+      "end_date": "2027-02-03",
+      "date_label": {
+        "zh": "2027年1月31日–2月3日",
+        "en": "Jan 31–Feb 3, 2027"
+      },
+      "url": "https://websummit.com/"
+    },
+    {
+      "id": "sports-six-nations-202702",
+      "category": "Sports",
+      "name": {
+        "zh": "男子六国橄榄球锦标赛",
+        "en": "Men's Six Nations Championship"
+      },
+      "summary": {
+        "zh": "英格兰、法国、爱尔兰等六队的欧洲橄榄球年度赛事，共五轮，3月13日以“超级星期六”收官。",
+        "en": "Europe's annual rugby union championship among six nations, played over five rounds and ending on 'Super Saturday' on March 13."
+      },
+      "location": {
+        "zh": "多国（爱尔兰、英格兰、法国等）",
+        "en": "England, France, Ireland, Italy, Scotland and Wales"
+      },
+      "start_date": "2027-02-05",
+      "end_date": "2027-03-13",
+      "date_label": {
+        "zh": "2027年2月5日–3月13日",
+        "en": "Feb 5–Mar 13, 2027"
+      },
+      "url": "https://www.sixnationsrugby.com/en/"
+    },
+    {
+      "id": "top-ecb-new-president-202702",
+      "category": "Top",
+      "name": {
+        "zh": "欧洲央行新任行长就任",
+        "en": "New ECB President Takes Office"
+      },
+      "summary": {
+        "zh": "西班牙人埃尔南德斯·德科斯拟接替提前离任的拉加德出任行长，任期八年，将是欧洲央行首位西班牙籍行长。",
+        "en": "Spain's Pablo Hernández de Cos is due to succeed Christine Lagarde, who leaves early, for an eight-year term; he would be the ECB's first Spanish president."
+      },
+      "location": {
+        "zh": "法兰克福，德国",
+        "en": "Frankfurt, Germany"
+      },
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-08",
+      "date_label": {
+        "zh": "2027年2月8日",
+        "en": "Feb 8, 2027"
+      },
+      "url": "https://www.ecb.europa.eu/"
+    },
+    {
+      "id": "top-munich-security-conference-202702",
+      "category": "Top",
+      "name": {
+        "zh": "慕尼黑安全会议",
+        "en": "Munich Security Conference"
+      },
+      "summary": {
+        "zh": "第63届会议，450多名国家元首、部长和安全政策人士聚首，讨论国际安全与防务议题。",
+        "en": "The 63rd edition brings together more than 450 senior decision-makers to discuss international security and defence."
+      },
+      "location": {
+        "zh": "慕尼黑，德国",
+        "en": "Munich, Germany"
+      },
+      "start_date": "2027-02-12",
+      "end_date": "2027-02-14",
+      "date_label": {
+        "zh": "2027年2月12–14日",
+        "en": "Feb 12–14, 2027"
+      },
+      "url": "https://securityconference.org/"
+    },
+    {
+      "id": "sports-super-bowl-202702",
+      "category": "Sports",
+      "name": {
+        "zh": "第61届超级碗",
+        "en": "Super Bowl LXI"
+      },
+      "summary": {
+        "zh": "美国职业橄榄球联盟（NFL）年度总决赛，中场秀由说唱歌手Jay-Z领衔，比赛在2月14日情人节举行。",
+        "en": "The NFL's championship game, played on Valentine's Day, with Jay-Z headlining the halftime show."
+      },
+      "location": {
+        "zh": "英格尔伍德（洛杉矶），美国",
+        "en": "Inglewood (Los Angeles), United States"
+      },
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "date_label": {
+        "zh": "2027年2月14日",
+        "en": "Feb 14, 2027"
+      },
+      "url": "https://www.nfl.com/news/super-bowl-lxi-event-info-overview"
+    },
+    {
+      "id": "sports-nba-all-star-202702",
+      "category": "Sports",
+      "name": {
+        "zh": "NBA全明星周末",
+        "en": "NBA All-Star Weekend"
+      },
+      "summary": {
+        "zh": "第76届全明星赛2月21日举行，此前有新秀赛、技巧挑战赛、三分球大赛和扣篮大赛。",
+        "en": "The 76th All-Star Game is on Feb 21, preceded by the Rising Stars game, Skills Challenge, 3-Point Contest and Slam Dunk Contest."
+      },
+      "location": {
+        "zh": "凤凰城，美国",
+        "en": "Phoenix, United States"
+      },
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-21",
+      "date_label": {
+        "zh": "2027年2月19–21日",
+        "en": "Feb 19–21, 2027"
+      },
+      "url": "https://www.nba.com/nba-all-star-weekend-future-locations"
+    },
+    {
+      "id": "tech-mwc-barcelona-202703",
+      "category": "Tech",
+      "name": {
+        "zh": "世界移动通信大会（MWC）",
+        "en": "MWC Barcelona 2027"
+      },
+      "summary": {
+        "zh": "全球移动通信行业年度盛会，涵盖手机、5G、人工智能和汽车互联等领域。",
+        "en": "The mobile and telecom industry's flagship annual show, covering devices, 5G, AI and connected cars."
+      },
+      "location": {
+        "zh": "巴塞罗那，西班牙",
+        "en": "Barcelona, Spain"
+      },
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-04",
+      "date_label": {
+        "zh": "2027年3月1–4日",
+        "en": "Mar 1–4, 2027"
+      },
+      "url": "https://www.mwcbarcelona.com/"
+    },
+    {
+      "id": "top-china-two-sessions-202703",
+      "category": "Top",
+      "name": {
+        "zh": "全国两会（全国人大、全国政协年会）",
+        "en": "China's Two Sessions (NPC and CPPCC)"
+      },
+      "summary": {
+        "zh": "全国人大与全国政协年度会议，通常3月初开幕，将审议政府工作报告；具体日期待官方公布。",
+        "en": "Annual sessions of China's NPC and CPPCC, usually opening in early March; exact dates are yet to be announced."
+      },
+      "location": {
+        "zh": "北京，中国",
+        "en": "Beijing, China"
+      },
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-31",
+      "date_label": {
+        "zh": "2027年3月初（具体日期待公布）",
+        "en": "Early March 2027 (exact dates TBA)"
+      },
+      "url": "https://www.npc.gov.cn/"
+    },
+    {
+      "id": "sports-f1-bahrain-opener-202703",
+      "category": "Sports",
+      "name": {
+        "zh": "F1赛季揭幕战（巴林大奖赛）",
+        "en": "Formula 1 Season Opener (Bahrain Grand Prix)"
+      },
+      "summary": {
+        "zh": "2027赛季共24站，揭幕战在巴林萨基尔赛道举行，随后一周进入沙特站。",
+        "en": "The 24-race 2027 season opens at Sakhir in Bahrain, followed a week later by Saudi Arabia."
+      },
+      "location": {
+        "zh": "萨基尔，巴林",
+        "en": "Sakhir, Bahrain"
+      },
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "date_label": {
+        "zh": "2027年3月12–14日",
+        "en": "Mar 12–14, 2027"
+      },
+      "url": "https://www.formula1.com/"
+    },
+    {
+      "id": "tech-nvidia-gtc-202703",
+      "category": "Tech",
+      "name": {
+        "zh": "英伟达GTC大会",
+        "en": "NVIDIA GTC 2027"
+      },
+      "summary": {
+        "zh": "英伟达年度AI与加速计算大会，黄仁勋将发表主题演讲，发布新一代产品与技术路线。",
+        "en": "NVIDIA's annual AI and accelerated computing conference, with a keynote by CEO Jensen Huang."
+      },
+      "location": {
+        "zh": "圣何塞，美国",
+        "en": "San Jose, United States"
+      },
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-18",
+      "date_label": {
+        "zh": "2027年3月15–18日",
+        "en": "Mar 15–18, 2027"
+      },
+      "url": "https://www.nvidia.com/gtc/"
+    },
+    {
+      "id": "top-european-council-202703",
+      "category": "Top",
+      "name": {
+        "zh": "欧盟峰会（欧洲理事会）",
+        "en": "European Council Summit"
+      },
+      "summary": {
+        "zh": "欧盟领导人在布鲁塞尔举行春季例行峰会，讨论欧盟重大政策与对外关系。",
+        "en": "EU leaders hold their regular spring summit in Brussels to discuss major EU policy and external relations."
+      },
+      "location": {
+        "zh": "布鲁塞尔，比利时",
+        "en": "Brussels, Belgium"
+      },
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-19",
+      "date_label": {
+        "zh": "2027年3月18–19日",
+        "en": "Mar 18–19, 2027"
+      },
+      "url": "https://www.consilium.europa.eu/"
+    },
+    {
+      "id": "top-france-presidential-election-202704",
+      "category": "Top",
+      "name": {
+        "zh": "法国总统选举",
+        "en": "French Presidential Election"
+      },
+      "summary": {
+        "zh": "马克龙任期将满，法国选出新总统；首轮投票预计在4月，必要时两周后举行第二轮。",
+        "en": "France elects the successor to Emmanuel Macron; the first round is expected in April, with a runoff two weeks later if needed."
+      },
+      "location": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "start_date": "2027-04-01",
+      "end_date": "2027-04-30",
+      "date_label": {
+        "zh": "2027年4月（具体日期待公布）",
+        "en": "April 2027 (exact date TBA)"
+      },
+      "url": "https://www.elysee.fr/"
+    },
+    {
+      "id": "sports-ncaa-final-four-202704",
+      "category": "Sports",
+      "name": {
+        "zh": "美国大学生篮球联赛四强赛（疯狂三月）",
+        "en": "NCAA Men's Final Four"
+      },
+      "summary": {
+        "zh": "美国大学生男篮锦标赛决出冠军，半决赛4月3日、决赛4月5日在底特律举行；本届起参赛队扩至76支。",
+        "en": "The NCAA men's basketball tournament crowns its champion in Detroit, with semifinals on April 3 and the final on April 5; the field expands to 76 teams."
+      },
+      "location": {
+        "zh": "底特律，美国",
+        "en": "Detroit, United States"
+      },
+      "start_date": "2027-04-03",
+      "end_date": "2027-04-05",
+      "date_label": {
+        "zh": "2027年4月3–5日",
+        "en": "Apr 3–5, 2027"
+      },
+      "url": "https://www.ncaa.com/mens-final-four/future-info"
+    },
+    {
+      "id": "tech-hannover-messe-202704",
+      "category": "Tech",
+      "name": {
+        "zh": "汉诺威工业博览会",
+        "en": "Hannover Messe 2027"
+      },
+      "summary": {
+        "zh": "全球最大的工业博览会，约3000家企业参展，自动化、人工智能和机器人是重点领域，西班牙为伙伴国。",
+        "en": "The world's largest industrial trade fair, with about 3,000 exhibitors and a focus on automation, AI and robotics; Spain is the partner country."
+      },
+      "location": {
+        "zh": "汉诺威，德国",
+        "en": "Hannover, Germany"
+      },
+      "start_date": "2027-04-05",
+      "end_date": "2027-04-08",
+      "date_label": {
+        "zh": "2027年4月5–8日",
+        "en": "Apr 5–8, 2027"
+      },
+      "url": "https://www.hannovermesse.de/en/"
+    },
+    {
+      "id": "sports-masters-202704",
+      "category": "Sports",
+      "name": {
+        "zh": "美国大师赛（高尔夫）",
+        "en": "The Masters"
+      },
+      "summary": {
+        "zh": "男子高尔夫年度第一个大满贯赛事，在奥古斯塔国家高尔夫俱乐部举行，4月11日决出冠军并颁发绿夹克。",
+        "en": "Golf's first men's major of the year at Augusta National, with the champion receiving the green jacket on April 11."
+      },
+      "location": {
+        "zh": "奥古斯塔，美国",
+        "en": "Augusta, United States"
+      },
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-11",
+      "date_label": {
+        "zh": "2027年4月8–11日",
+        "en": "Apr 8–11, 2027"
+      },
+      "url": "https://www.masters.com/"
+    },
+    {
+      "id": "top-imf-world-bank-spring-meetings-202704",
+      "category": "Top",
+      "name": {
+        "zh": "国际货币基金组织与世界银行春季会议",
+        "en": "IMF and World Bank Spring Meetings"
+      },
+      "summary": {
+        "zh": "各国财长和央行行长齐聚华盛顿，讨论全球经济前景与国际金融议题。",
+        "en": "Finance ministers and central bank governors gather in Washington to discuss the global economic outlook and international finance."
+      },
+      "location": {
+        "zh": "华盛顿，美国",
+        "en": "Washington, D.C., United States"
+      },
+      "start_date": "2027-04-12",
+      "end_date": "2027-04-18",
+      "date_label": {
+        "zh": "2027年4月12–18日",
+        "en": "Apr 12–18, 2027"
+      },
+      "url": "https://www.worldbank.org/en/meetings/splash/about"
+    },
+    {
+      "id": "tech-humanoid-half-marathon-202704",
+      "category": "Tech",
+      "name": {
+        "zh": "北京亦庄人形机器人半程马拉松",
+        "en": "Beijing Yizhuang Humanoid Robot Half Marathon"
+      },
+      "summary": {
+        "zh": "人形机器人与人类跑者同场的半程马拉松，2026年冠军成绩超越人类半马世界纪录，2027年将面向全球招募队伍。",
+        "en": "A half marathon in which humanoid robots race alongside human runners; the 2026 winner beat the human world record, and teams are being recruited globally for 2027."
+      },
+      "location": {
+        "zh": "北京，中国",
+        "en": "Beijing, China"
+      },
+      "start_date": "2027-04-18",
+      "end_date": "2027-04-18",
+      "date_label": {
+        "zh": "2027年4月18日",
+        "en": "Apr 18, 2027"
+      },
+      "url": "https://www.stdaily.com/web/gdxw/2026-08/24/content_568856.html"
+    }
+  ]
+}
