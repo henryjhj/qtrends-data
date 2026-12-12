@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,8 +40,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,826 dead by December 11, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月11日加沙累计死亡74826人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,883 dead by December 13, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月13日加沙累计死亡74883人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -63,7 +63,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-13",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -737,7 +737,7 @@
     "tag": "Germany Far-right Rise",
     "tag_cn": "德国极右翼崛起",
     "first_seen": "2026-09-07",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "synonyms": [
       "德国极右翼胜选",
       "AfD州选胜利",
@@ -1816,7 +1816,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2288,5 +2288,22 @@
     ],
     "desc": "A UK immigration measure announced on December 10, 2026, suspending visitor visas for Eritrean nationals, including tourism, family visits and business trips. The restrictions are intended to secure Eritrea's cooperation with migrant returns and constitute Britain's first visitor-visa suspension covering an entire nationality.",
     "desc_cn": "英国于2026年12月10日宣布的入境限制措施，暂停向厄立特里亚公民签发涵盖旅游、探亲及商务的访客签证，以促使厄方配合接收遣返移民；这是英国首次针对单一国家实施全覆盖访客签证暂停。"
+  },
+  {
+    "tag_id": 145,
+    "tag": "Serbia Explosives Plant Blast",
+    "tag_cn": "塞尔维亚军工厂爆炸",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "synonyms": [
+      "塞尔维亚炸药厂爆炸",
+      "第一火花军工厂爆炸",
+      "Prva Iskra explosion",
+      "Baric factory explosion",
+      "Serbia military factory blast",
+      "贝尔格莱德军工厂爆炸"
+    ],
+    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, Serbia, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By 15:00 that day 11 were dead and 1,772 sought medical care, including 41 children. Three days of national mourning began December 13; the cause is under investigation and sabotage is not ruled out.",
+    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至当日15时，事故造成11人死亡、1772人就医，含41名儿童。政府宣布12月13日至15日为全国哀悼日；爆炸原因仍在调查，未排除蓄意破坏。"
   }
 ]
