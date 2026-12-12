@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-13",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -9,8 +9,8 @@
         "en": "US Federal Funding Deadline"
       },
       "summary": {
-        "zh": "联邦政府临时拨款将于12月11日到期，众议院已通过延长至2027年3月19日的短期拨款案，待参议院通过以避免停摆。",
-        "en": "Federal funding lapses Dec 11 unless the Senate passes the House-approved stopgap extending it to March 19, 2027."
+        "zh": "参议院12月11日通过、总统12日签署短期拨款法案，大部分联邦机构拨款延长至2027年3月19日，避免政府停摆。",
+        "en": "The Senate passed and the president signed a stopgap funding law on Dec 11-12, extending most agencies' funding to March 19, 2027 and averting a shutdown."
       },
       "location": {
         "zh": "华盛顿，美国",
@@ -45,7 +45,7 @@
         "zh": "2026年12月14–15日",
         "en": "Dec 14–15, 2026"
       },
-      "url": "https://www.cityofdoral.com/G20"
+      "url": "https://g20.org/"
     },
     {
       "id": "top-european-council-202612",
@@ -138,29 +138,6 @@
         "en": "Jan 6–9, 2027"
       },
       "url": "https://www.ces.tech/"
-    },
-    {
-      "id": "sports-afc-asian-cup-202701",
-      "category": "Sports",
-      "name": {
-        "zh": "亚洲杯足球赛（沙特）",
-        "en": "AFC Asian Cup Saudi Arabia 2027"
-      },
-      "summary": {
-        "zh": "24队参赛，中国队与伊朗、叙利亚、吉尔吉斯斯坦同在C组，1月9日首战伊朗；决赛2月5日在利雅得举行。",
-        "en": "24 teams compete; China are in Group C with Iran, Syria and Kyrgyzstan and open against Iran on Jan 9; the final is on Feb 5 in Riyadh."
-      },
-      "location": {
-        "zh": "利雅得、吉达等地，沙特阿拉伯",
-        "en": "Riyadh, Jeddah and Al Khobar, Saudi Arabia"
-      },
-      "start_date": "2027-01-07",
-      "end_date": "2027-02-05",
-      "date_label": {
-        "zh": "2027年1月7日–2月5日",
-        "en": "Jan 7–Feb 5, 2027"
-      },
-      "url": "https://www.the-afc.com/en/national/afc_asian_cup.html"
     },
     {
       "id": "top-nigeria-election-202701",
@@ -292,11 +269,11 @@
         "zh": "法兰克福，德国",
         "en": "Frankfurt, Germany"
       },
-      "start_date": "2027-02-08",
-      "end_date": "2027-02-08",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
       "date_label": {
-        "zh": "2027年2月8日",
-        "en": "Feb 8, 2027"
+        "zh": "2027年2月7日",
+        "en": "Feb 7, 2027"
       },
       "url": "https://www.ecb.europa.eu/"
     },
@@ -368,6 +345,29 @@
         "en": "Feb 19–21, 2027"
       },
       "url": "https://www.nba.com/nba-all-star-weekend-future-locations"
+    },
+    {
+      "id": "sports-daytona-500-202612",
+      "category": "Sports",
+      "name": {
+        "zh": "第69届戴通纳500大赛",
+        "en": "69th Daytona 500"
+      },
+      "summary": {
+        "zh": "NASCAR赛季揭幕战，在戴通纳国际赛道举行，是美国收视率最高的赛车赛事之一。",
+        "en": "NASCAR's season-opening race at Daytona International Speedway, one of the most-watched motorsport events in the US."
+      },
+      "location": {
+        "zh": "戴通纳比奇，美国",
+        "en": "Daytona Beach, United States"
+      },
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "date_label": {
+        "zh": "2027年2月21日",
+        "en": "Feb 21, 2027"
+      },
+      "url": "https://www.daytonainternationalspeedway.com/"
     },
     {
       "id": "tech-mwc-barcelona-202703",
@@ -462,6 +462,29 @@
       "url": "https://www.nvidia.com/gtc/"
     },
     {
+      "id": "tech-sxsw-202612",
+      "category": "Tech",
+      "name": {
+        "zh": "西南偏南大会（SXSW 2027）",
+        "en": "South by Southwest (SXSW) 2027"
+      },
+      "summary": {
+        "zh": "集科技、电影、音乐与喜剧于一体的全球性创意大会，在奥斯汀市中心举行。",
+        "en": "A global creativity conference spanning tech, film, music and comedy, held in downtown Austin, Texas."
+      },
+      "location": {
+        "zh": "奥斯汀，美国",
+        "en": "Austin, United States"
+      },
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-21",
+      "date_label": {
+        "zh": "2027年3月15–21日",
+        "en": "Mar 15–21, 2027"
+      },
+      "url": "https://sxsw.com/"
+    },
+    {
       "id": "top-european-council-202703",
       "category": "Top",
       "name": {
@@ -485,27 +508,27 @@
       "url": "https://www.consilium.europa.eu/"
     },
     {
-      "id": "top-france-presidential-election-202704",
+      "id": "top-us-funding-deadline-march-202612",
       "category": "Top",
       "name": {
-        "zh": "法国总统选举",
-        "en": "French Presidential Election"
+        "zh": "美国联邦政府拨款再次到期",
+        "en": "US Federal Funding Deadline (March 2027)"
       },
       "summary": {
-        "zh": "马克龙任期将满，法国选出新总统；首轮投票预计在4月，必要时两周后举行第二轮。",
-        "en": "France elects the successor to Emmanuel Macron; the first round is expected in April, with a runoff two weeks later if needed."
+        "zh": "短期拨款法案将大部分联邦机构资金维持至3月19日，届时若无新拨款法案，政府将面临部分停摆。",
+        "en": "A stopgap law keeps most federal agencies funded through March 19, 2027; absent new appropriations, parts of the government would shut down."
       },
       "location": {
-        "zh": "法国",
-        "en": "France"
+        "zh": "华盛顿，美国",
+        "en": "Washington, D.C., United States"
       },
-      "start_date": "2027-04-01",
-      "end_date": "2027-04-30",
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-19",
       "date_label": {
-        "zh": "2027年4月（具体日期待公布）",
-        "en": "April 2027 (exact date TBA)"
+        "zh": "2027年3月19日",
+        "en": "Mar 19, 2027"
       },
-      "url": "https://www.elysee.fr/"
+      "url": "https://www.appropriations.senate.gov/"
     },
     {
       "id": "sports-ncaa-final-four-202704",
@@ -621,6 +644,75 @@
         "en": "Apr 18, 2027"
       },
       "url": "https://www.stdaily.com/web/gdxw/2026-08/24/content_568856.html"
+    },
+    {
+      "id": "top-france-presidential-election-202704",
+      "category": "Top",
+      "name": {
+        "zh": "法国总统选举",
+        "en": "French Presidential Election"
+      },
+      "summary": {
+        "zh": "马克龙任期届满，法国选举新总统；首轮投票定于4月18日，第二轮5月2日举行。",
+        "en": "France elects a successor to Emmanuel Macron; the first round is set for April 18, with a runoff on May 2."
+      },
+      "location": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "start_date": "2027-04-18",
+      "end_date": "2027-05-02",
+      "date_label": {
+        "zh": "2027年4月18日、5月2日（两轮投票）",
+        "en": "Apr 18 & May 2, 2027"
+      },
+      "url": "https://www.elysee.fr/"
+    },
+    {
+      "id": "tech-shanghai-auto-show-202612",
+      "category": "Tech",
+      "name": {
+        "zh": "上海国际汽车工业展览会",
+        "en": "Auto Shanghai 2027"
+      },
+      "summary": {
+        "zh": "中国规模最大的汽车展会，全球车企集中发布新车与智能驾驶技术，本届首设具身智能展区。",
+        "en": "China's largest auto show, where global automakers unveil new models and smart-driving tech; this edition adds an embodied-AI zone."
+      },
+      "location": {
+        "zh": "上海，中国",
+        "en": "Shanghai, China"
+      },
+      "start_date": "2027-04-23",
+      "end_date": "2027-05-02",
+      "date_label": {
+        "zh": "2027年4月23日–5月2日",
+        "en": "Apr 23–May 2, 2027"
+      },
+      "url": "https://autoshanghai.org/"
+    },
+    {
+      "id": "sports-kentucky-derby-202612",
+      "category": "Sports",
+      "name": {
+        "zh": "第153届肯塔基德比",
+        "en": "153rd Kentucky Derby"
+      },
+      "summary": {
+        "zh": "三岁纯血马参加的美国经典赛马赛事，为三冠大赛首站，在丘吉尔唐斯赛马场举行。",
+        "en": "The first leg of US horse racing's Triple Crown for three-year-olds, held at Churchill Downs in Louisville, Kentucky."
+      },
+      "location": {
+        "zh": "路易斯维尔，美国",
+        "en": "Louisville, United States"
+      },
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-01",
+      "date_label": {
+        "zh": "2027年5月1日",
+        "en": "May 1, 2027"
+      },
+      "url": "https://www.kentuckyderby.com/"
     }
   ]
 }
