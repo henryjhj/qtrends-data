@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -247,7 +247,7 @@
     "tag": "ICE Immigration Enforcement",
     "tag_cn": "ICE移民执法行动",
     "first_seen": "2026-01-02",
-    "last_seen": "2026-09-22",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "ICE抓捕行动",
       "ICE移民突袭",
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1057,7 +1057,7 @@
     "tag": "US China Trade War",
     "tag_cn": "美中贸易战",
     "first_seen": "2026-09-23",
-    "last_seen": "2026-11-18",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "中美贸易战",
       "美中关税战",
@@ -2328,7 +2328,7 @@
     "tag": "G20 Miami Summit",
     "tag_cn": "G20迈阿密峰会",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "synonyms": [
       "二十国集团领导人第二十一次峰会",
       "G20 Doral summit",
@@ -2338,5 +2338,35 @@
     ],
     "desc": "The 21st G20 leaders' summit took place on December 14-15, 2026 at Trump National Doral near Miami. Xi Jinping spoke on growth and deregulation and met Germany's Merz and EU leaders; several prominent leaders were absent. Trump said he had just spoken to Putin and that Russia and Ukraine would fully cease fire on December 24-26.",
     "desc_cn": "二十国集团领导人第二十一次峰会于2026年12月14日至15日在美国迈阿密附近的多拉尔举行。习近平出席并就增长与去监管议题发表讲话，其间会见德国总理默茨及欧盟领导人；多名重要领导人缺席。特朗普称当日与普京通话，俄乌将于12月24日至26日全面停火。"
+  },
+  {
+    "tag_id": 148,
+    "tag": "Pakistan Balochistan Attack",
+    "tag_cn": "巴基斯坦俾路支袭击",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "synonyms": [
+      "Pasni attack",
+      "Gwadar highway attack",
+      "巴基斯坦帕斯尼袭击",
+      "俾路支公路枪击"
+    ],
+    "desc": "A separatist militant attack in Pasni, Gwadar district, Pakistan, on December 15, 2026. Gunmen fired on civilians along the Coastal Highway. As of December 16, 10 civilians and one soldier had been killed; security forces reported killing all six attackers.",
+    "desc_cn": "2026年12月15日，分离主义武装分子在巴基斯坦俾路支省瓜达尔县帕斯尼的沿海公路枪击平民。截至12月16日，事件造成10名平民和1名士兵死亡，安全部队称已击毙全部6名袭击者。"
+  },
+  {
+    "tag_id": 149,
+    "tag": "Colombia Festival Bombing",
+    "tag_cn": "哥伦比亚节庆爆炸",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "synonyms": [
+      "Inzá drone attack",
+      "Inza festival bombing",
+      "因萨无人机袭击",
+      "因萨节庆爆炸"
+    ],
+    "desc": "An explosive-laden drone attack during a festival concert in Inzá, Cauca Department, Colombia, on December 15, 2026. The blast targeted a police station near the crowded main square; authorities reported 69 injuries as of December 15 and attributed the attack to FARC dissidents.",
+    "desc_cn": "2026年12月15日，哥伦比亚考卡省因萨市节庆音乐会遭无人机爆炸物袭击，爆炸针对主广场附近的警察局并波及聚集民众。截至当日，官方报告69人受伤；当局将袭击归咎于哥伦比亚革命武装力量（FARC）异议派。"
   }
 ]
