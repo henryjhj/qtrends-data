@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -19,15 +19,15 @@
       "俄大规模打击乌克兰",
       "Russia massive strike Ukraine"
     ],
-    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Trilateral talks in Abu Dhabi ended Nov 11 with a prisoner swap. Nov 24 Zelensky confirmed striking Russian cargo ship Sparta II; Kyiv named Drapatyi commander-in-chief.",
-    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。俄美乌三方会谈11月11日在阿布扎比结束，达成换俘协议。11月24日泽连斯基证实乌方在芬兰湾袭击俄货船；乌任命德拉帕蒂为总司令。"
+    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Trilateral talks in Abu Dhabi ended Nov 11 with a prisoner swap. Nov 24 Zelensky confirmed striking Russian cargo ship Sparta II; Kyiv named Drapatyi commander-in-chief. On Dec 15 they began the war's largest prisoner swap, 500 each.",
+    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。俄美乌三方会谈11月11日在阿布扎比结束，达成换俘协议。11月24日泽连斯基证实乌方在芬兰湾袭击俄货船；乌任命德拉帕蒂为总司令。12月15日双方各换俘500人，规模空前。"
   },
   {
     "tag_id": 2,
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,8 +40,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,893 dead by December 13, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月13日加沙累计死亡74893人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,906 dead by December 16, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月16日加沙累计死亡74906人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -822,8 +822,8 @@
       "胡塞袭击沙特军事基地",
       "Houthi attack Saudi base"
     ],
-    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage.",
-    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。"
+    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port.",
+    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。"
   },
   {
     "tag_id": 54,
@@ -1942,7 +1942,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -1970,8 +1970,8 @@
       "黄仁勋参议院听证会",
       "Jensen Huang Senate hearing"
     ],
-    "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned, was reinstated as CEO on November 23, and testified before Congress on December 3, acknowledging that Nvidia chips were being smuggled amid bipartisan calls for further investigation.",
-    "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职，11月23日被董事会恢复CEO职务，12月3日赴国会作证，承认芯片遭走私，两党议员要求继续调查。"
+    "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned, was reinstated as CEO on November 23, and testified before Congress on December 3, acknowledging that Nvidia chips were being smuggled amid bipartisan calls for further investigation. In December New York's attorney general opened an inquiry, joining California.",
+    "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职，11月23日被董事会恢复CEO职务，12月3日赴国会作证，承认芯片遭走私，两党议员要求继续调查。12月纽约州总检察长也对其展开调查。"
   },
   {
     "tag_id": 125,
@@ -2246,7 +2246,7 @@
     "tag": "Liang Beaten to Death",
     "tag_cn": "梁杰财被殴致死",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "Liang Jiecai",
       "梁杰才",
@@ -2294,7 +2294,7 @@
     "tag": "Serbia Explosives Plant Blast",
     "tag_cn": "塞尔维亚军工厂爆炸",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "塞尔维亚炸药厂爆炸",
       "第一火花军工厂爆炸",
@@ -2303,15 +2303,15 @@
       "Serbia military factory blast",
       "贝尔格莱德军工厂爆炸"
     ],
-    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 13 the toll had reached 14 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the cause is still under investigation.",
-    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月13日死亡人数升至14人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；爆炸原因仍在调查，未排除蓄意破坏。"
+    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 13 the toll had reached 14 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
+    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月13日死亡人数升至14人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
   },
   {
     "tag_id": 146,
     "tag": "Gansu Huining Earthquake",
     "tag_cn": "甘肃会宁地震",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "会宁地震",
       "甘肃地震",
@@ -2328,7 +2328,7 @@
     "tag": "G20 Miami Summit",
     "tag_cn": "G20迈阿密峰会",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "synonyms": [
       "二十国集团领导人第二十一次峰会",
       "G20 Doral summit",
