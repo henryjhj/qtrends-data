@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -55,8 +55,8 @@
         "en": "European Council Summit"
       },
       "summary": {
-        "zh": "欧盟领导人在布鲁塞尔商讨2028–2034年长期预算，并预计确认欧洲央行下任行长人选。",
-        "en": "EU leaders meet to work on the 2028–2034 long-term budget and are expected to confirm the next ECB president."
+        "zh": "欧盟领导人在布鲁塞尔商讨2028–2034年长期预算，欧洲央行下任行长人选已在会前敲定。",
+        "en": "EU leaders meet in Brussels to discuss the 2028–2034 long-term budget; the next ECB president was settled before the summit."
       },
       "location": {
         "zh": "布鲁塞尔，比利时",
@@ -262,8 +262,8 @@
         "en": "New ECB President Takes Office"
       },
       "summary": {
-        "zh": "西班牙人埃尔南德斯·德科斯拟接替提前离任的拉加德出任行长，任期八年，将是欧洲央行首位西班牙籍行长。",
-        "en": "Spain's Pablo Hernández de Cos is due to succeed Christine Lagarde, who leaves early, for an eight-year term; he would be the ECB's first Spanish president."
+        "zh": "欧盟领导人已任命西班牙人埃尔南德斯·德科斯接替提前离任的拉加德出任行长，任期八年，将是欧洲央行首位西班牙籍行长。",
+        "en": "EU leaders have appointed Spain's Pablo Hernandez de Cos to succeed Christine Lagarde, who leaves early, for an eight-year term; he is the ECB's first Spanish president."
       },
       "location": {
         "zh": "法兰克福，德国",
