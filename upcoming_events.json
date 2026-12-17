@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -55,18 +55,18 @@
         "en": "European Council Summit"
       },
       "summary": {
-        "zh": "欧盟领导人在布鲁塞尔商讨2028–2034年长期预算，欧洲央行下任行长人选已在会前敲定。",
-        "en": "EU leaders meet in Brussels to discuss the 2028–2034 long-term budget; the next ECB president was settled before the summit."
+        "zh": "欧盟年内最后一次峰会缩短为一天，聚焦对乌支持与欧洲竞争力；长期预算与对乌额外贷款留待2027年1月峰会决定。",
+        "en": "The EU's final summit of the year was cut to one day, focusing on support for Ukraine and competitiveness; budget and extra Ukraine loans were left to a January 2027 summit."
       },
       "location": {
         "zh": "布鲁塞尔，比利时",
         "en": "Brussels, Belgium"
       },
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-18",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
       "date_label": {
-        "zh": "2026年12月17–18日",
-        "en": "Dec 17–18, 2026"
+        "zh": "2026年12月16日",
+        "en": "Dec 16, 2026"
       },
       "url": "https://www.consilium.europa.eu/"
     },
@@ -207,6 +207,29 @@
         "en": "Jan 18–22, 2027"
       },
       "url": "https://events.weforum.org/en/events/world-economic-forum-annual-meeting-2027"
+    },
+    {
+      "id": "top-european-council-budget-202612",
+      "category": "Top",
+      "name": {
+        "zh": "欧盟特别峰会（长期预算）",
+        "en": "European Council Special Summit on the EU Budget"
+      },
+      "summary": {
+        "zh": "欧盟领导人召开特别峰会，力争就2028–2034年长期预算达成一致，并讨论2027年对乌贷款方案。",
+        "en": "EU leaders hold a special summit seeking agreement on the 2028–2034 long-term budget and discussing a proposed 2027 loan for Ukraine."
+      },
+      "location": {
+        "zh": "布鲁塞尔，比利时",
+        "en": "Brussels, Belgium"
+      },
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "date_label": {
+        "zh": "2027年1月21日",
+        "en": "Jan 21, 2027"
+      },
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/"
     },
     {
       "id": "tech-web-summit-qatar-202701",
