@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -27,7 +27,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -40,15 +40,15 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,908 dead by December 17, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月17日加沙累计死亡74908人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,933 dead by December 19, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月19日加沙累计死亡74933人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
     "tag": "Sudan Civil War",
     "tag_cn": "苏丹内战",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "苏丹冲突",
       "苏丹武装冲突",
@@ -92,7 +92,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -812,7 +812,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1475,7 +1475,7 @@
     "tag": "France Student Protests",
     "tag_cn": "法国学生抗议",
     "first_seen": "2026-09-10",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "法国高中生抗议",
       "法国教育抗议",
@@ -2374,7 +2374,7 @@
     "tag": "Japan Security Documents",
     "tag_cn": "日本安保三文件",
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "synonyms": [
       "日本扩军备武",
       "Japan rearmament",
