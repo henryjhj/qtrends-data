@@ -4,20 +4,14 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
       "乌克兰战争",
       "Ukraine conflict",
       "Russia-Ukraine war",
-      "Oleshky evacuation",
-      "乌克兰击沉俄舰",
-      "Ukraine sinks Russian warship",
-      "俄水星号护卫舰沉没",
-      "Russian Mercury frigate sunk",
-      "俄大规模打击乌克兰",
-      "Russia massive strike Ukraine"
+      "俄大规模打击乌克兰"
     ],
     "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Trilateral talks in Abu Dhabi ended Nov 11 with a prisoner swap. Nov 24 Zelensky confirmed striking Russian cargo ship Sparta II; Kyiv named Drapatyi commander-in-chief. On Dec 15 they began the war's largest prisoner swap, 500 each.",
     "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。俄美乌三方会谈11月11日在阿布扎比结束，达成换俘协议。11月24日泽连斯基证实乌方在芬兰湾袭击俄货船；乌任命德拉帕蒂为总司令。12月15日双方各换俘500人，规模空前。"
@@ -92,14 +86,13 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
       "Hormuz closure",
       "Strait of Hormuz closure",
       "霍尔木兹船只遇袭",
-      "Hormuz ship attacks",
       "Strait of Hormuz blockade"
     ],
     "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; tankers hit mines in October–November. On Dec 6–7 five tankers were reported ablaze and an LNG carrier was hit.",
@@ -2294,17 +2287,17 @@
     "tag": "Serbia Explosives Plant Blast",
     "tag_cn": "塞尔维亚军工厂爆炸",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-21",
     "synonyms": [
       "塞尔维亚炸药厂爆炸",
       "第一火花军工厂爆炸",
       "Prva Iskra explosion",
-      "Baric factory explosion",
       "Serbia military factory blast",
-      "贝尔格莱德军工厂爆炸"
+      "贝尔格莱德军工厂爆炸",
+      "Serbia Factory Blast"
     ],
-    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 13 the toll had reached 14 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
-    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月13日死亡人数升至14人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
+    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 20 the toll had reached 16 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
+    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月20日死亡人数升至16人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
   },
   {
     "tag_id": 146,
@@ -2374,13 +2367,14 @@
     "tag": "Japan Security Documents",
     "tag_cn": "日本安保三文件",
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "synonyms": [
       "日本扩军备武",
       "Japan rearmament",
       "Japan defense buildup",
       "日本防卫费创新高",
-      "Japan security strategy"
+      "Japan security strategy",
+      "Japan Defense Expansion"
     ],
     "desc": "Japan approved revised security, defense and buildup documents on December 18, 2026, setting fiscal 2027-2031 defense spending at about 66.3 trillion yen, 54% above the previous plan, with security outlays aimed at 3% of GDP by fiscal 2031. The three non-nuclear principles remain, but a decision on nuclear submarines is due within a year.",
     "desc_cn": "日本政府2026年12月18日通过新版“安保三文件”，即《国家安全保障战略》《国家防卫战略》《防卫力整备计划》。文件将2027至2031财年防卫预算定为约66.3万亿日元，较上个五年计划增加54%，并提出到2031财年安保相关支出约占GDP的3%。文件保留“无核三原则”，但拟在一年内决定是否引进核动力潜艇。中方已提出严正交涉。"
