@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -138,6 +138,29 @@
         "en": "Jan 6–9, 2027"
       },
       "url": "https://www.ces.tech/"
+    },
+    {
+      "id": "top-bbnj-cop1-202612",
+      "category": "Top",
+      "name": {
+        "zh": "《海洋生物多样性协定》首次缔约方大会",
+        "en": "First COP of the High Seas Treaty (BBNJ)"
+      },
+      "summary": {
+        "zh": "《公海条约》生效后的首次缔约方大会，将制定协定实施规则，并就秘书处选址作出决定，中国提名厦门。",
+        "en": "The first conference of parties to the high seas treaty will set implementation rules and choose where its secretariat sits; China has nominated Xiamen."
+      },
+      "location": {
+        "zh": "纽约，美国",
+        "en": "New York, United States"
+      },
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-22",
+      "date_label": {
+        "zh": "2027年1月11–22日",
+        "en": "Jan 11–22, 2027"
+      },
+      "url": "https://www.un.org/"
     },
     {
       "id": "top-nigeria-election-202701",
