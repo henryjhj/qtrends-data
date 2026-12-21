@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -57,7 +57,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-22",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -564,7 +564,7 @@
     "tag": "SpaceX Starship",
     "tag_cn": "SpaceX星舰",
     "first_seen": "2026-05-22",
-    "last_seen": "2026-11-15",
+    "last_seen": "2026-12-22",
     "synonyms": [
       "星舰V3",
       "星舰第三代",
@@ -1935,7 +1935,7 @@
     "tag": "Nvidia Scandal",
     "tag_cn": "黄仁勋风波",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-22",
     "synonyms": [
       "Jensen Huang investigation",
       "Jensen Huang controversy",
@@ -2287,7 +2287,7 @@
     "tag": "Serbia Explosives Plant Blast",
     "tag_cn": "塞尔维亚军工厂爆炸",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "synonyms": [
       "塞尔维亚炸药厂爆炸",
       "第一火花军工厂爆炸",
@@ -2296,8 +2296,8 @@
       "贝尔格莱德军工厂爆炸",
       "Serbia Factory Blast"
     ],
-    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 20 the toll had reached 16 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
-    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月20日死亡人数升至16人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
+    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 21 the toll had reached 17 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
+    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月21日死亡人数升至17人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
   },
   {
     "tag_id": 146,
@@ -2378,5 +2378,22 @@
     ],
     "desc": "Japan approved revised security, defense and buildup documents on December 18, 2026, setting fiscal 2027-2031 defense spending at about 66.3 trillion yen, 54% above the previous plan, with security outlays aimed at 3% of GDP by fiscal 2031. The three non-nuclear principles remain, but a decision on nuclear submarines is due within a year.",
     "desc_cn": "日本政府2026年12月18日通过新版“安保三文件”，即《国家安全保障战略》《国家防卫战略》《防卫力整备计划》。文件将2027至2031财年防卫预算定为约66.3万亿日元，较上个五年计划增加54%，并提出到2031财年安保相关支出约占GDP的3%。文件保留“无核三原则”，但拟在一年内决定是否引进核动力潜艇。中方已提出严正交涉。"
+  },
+  {
+    "tag_id": 151,
+    "tag": "US AI Chip Curbs",
+    "tag_cn": "美国AI芯片管制",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "synonyms": [
+      "Export Controls Modernization Act",
+      "US chip export controls",
+      "AI芯片出口禁令",
+      "美对华芯片出口管制",
+      "众议院芯片法案",
+      "S.6088"
+    ],
+    "desc": "US law, the Export Controls Modernization Act of 2026 (S. 6088), that writes curbs on advanced AI chip sales to China into statute and extends them to chips used remotely in foreign data centres. The Senate passed it by unanimous consent on December 20, 2026, and the House approved it 331-0 the next day; it awaits the president's signature.",
+    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过，待总统签署生效。"
   }
 ]
