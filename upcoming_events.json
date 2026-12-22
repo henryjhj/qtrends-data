@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -759,6 +759,29 @@
         "en": "May 1, 2027"
       },
       "url": "https://www.kentuckyderby.com/"
+    },
+    {
+      "id": "sports-pga-championship-202612",
+      "category": "Sports",
+      "name": {
+        "zh": "美国职业高尔夫球锦标赛（PGA锦标赛）",
+        "en": "PGA Championship 2027"
+      },
+      "summary": {
+        "zh": "男子高尔夫年度四大满贯之一，2027年在得克萨斯州弗里斯科的PGA Frisco球场举行。",
+        "en": "One of golf's four men's majors, played at Fields Ranch East at PGA Frisco in Frisco, Texas."
+      },
+      "location": {
+        "zh": "弗里斯科，美国",
+        "en": "Frisco, United States"
+      },
+      "start_date": "2027-05-20",
+      "end_date": "2027-05-23",
+      "date_label": {
+        "zh": "2027年5月20–23日",
+        "en": "May 20–23, 2027"
+      },
+      "url": "https://www.pgachampionship.com/"
     }
   ]
 }
