@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -57,7 +57,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -1809,7 +1809,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2287,7 +2287,7 @@
     "tag": "Serbia Explosives Plant Blast",
     "tag_cn": "塞尔维亚军工厂爆炸",
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "塞尔维亚炸药厂爆炸",
       "第一火花军工厂爆炸",
@@ -2296,15 +2296,15 @@
       "贝尔格莱德军工厂爆炸",
       "Serbia Factory Blast"
     ],
-    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 21 the toll had reached 17 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
-    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月21日死亡人数升至17人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
+    "desc": "The Prva Iskra explosives plant in Baric, near Belgrade, exploded early on Dec 12, 2026, leveling much of the site and damaging nearby homes. By December 22 the confirmed toll had reached 20 dead with over 1,700 injured, and thousands remained displaced. Three days of national mourning began December 13; the fire was fully extinguished on December 16 and sabotage has not been ruled out.",
+    "desc_cn": "2026年12月12日凌晨，贝尔格莱德郊区巴里奇的“第一火花”炸药厂发生爆炸，厂区几近夷平，周边民房严重受损。截至12月22日死亡人数升至20人、逾1700人受伤，数千人仍流离失所。政府宣布12月13日至15日为全国哀悼日；12月16日明火被完全扑灭，原因仍在调查，未排除蓄意破坏。"
   },
   {
     "tag_id": 146,
     "tag": "Gansu Huining Earthquake",
     "tag_cn": "甘肃会宁地震",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "会宁地震",
       "甘肃地震",
@@ -2384,7 +2384,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2395,5 +2395,20 @@
     ],
     "desc": "US law, the Export Controls Modernization Act of 2026 (S. 6088), that writes curbs on advanced AI chip sales to China into statute and extends them to chips used remotely in foreign data centres. The Senate passed it by unanimous consent on December 20, 2026, and the House approved it 331-0 the next day; it awaits the president's signature.",
     "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过，待总统签署生效。"
+  },
+  {
+    "tag_id": 152,
+    "tag": "India Coal Mine Blast",
+    "tag_cn": "印度煤矿爆炸事故",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "synonyms": [
+      "Chinakuri mine disaster",
+      "West Bengal mine blast",
+      "印度钦纳库里煤矿爆炸",
+      "Chinakuri colliery explosion"
+    ],
+    "desc": "Explosion at the Chinakuri No. 3 colliery in West Bengal's Paschim Bardhaman district on December 13, 2026, trapped more than 60 miners underground. By December 22, rescuers had recovered 36 bodies; 42 deaths were confirmed and about 20 workers remained missing as flooding blocked the search in deep sections.",
+    "desc_cn": "2026年12月13日，印度西孟加拉邦西巴德哈曼县钦纳库里3号煤矿发生爆炸，60余名矿工被困井下。截至12月22日，救援人员已找到36具遗体，确认死亡42人，仍有约20人失踪；深部积水阻碍搜救。"
   }
 ]
