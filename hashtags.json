@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -13,15 +13,15 @@
       "Russia-Ukraine war",
       "俄大规模打击乌克兰"
     ],
-    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Trilateral talks in Abu Dhabi ended Nov 11 with a prisoner swap. Nov 24 Zelensky confirmed striking Russian cargo ship Sparta II; Kyiv named Drapatyi commander-in-chief. On Dec 15 they began the war's largest prisoner swap, 500 each.",
-    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。俄美乌三方会谈11月11日在阿布扎比结束，达成换俘协议。11月24日泽连斯基证实乌方在芬兰湾袭击俄货船；乌任命德拉帕蒂为总司令。12月15日双方各换俘500人，规模空前。"
+    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war; Russia launched a full-scale invasion on Feb 24, 2022. A US-brokered Christmas truce took effect at midnight Moscow time on Dec 24, 2026, the first of three 48-hour pauses running to Jan 8, 2027; hours earlier Russian strikes killed at least 17 people in Ukraine.",
+    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。12月15日双方各换俘500人。经美国斡旋，自莫斯科时间2026年12月24日零时起全线停火，这是岁末年初三个48小时停火期的第一个，延续至2027年1月8日；停火前数小时俄空袭致至少17人死亡。"
   },
   {
     "tag_id": 2,
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-24",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -34,8 +34,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,933 dead by December 19, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月19日加沙累计死亡74933人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,962 dead by December 23, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月23日加沙累计死亡74962人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -141,7 +141,7 @@
     "tag": "Korean Peninsula Tensions",
     "tag_cn": "朝鲜半岛局势",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-24",
     "synonyms": [
       "朝韩紧张",
       "朝鲜导弹试射",
@@ -305,7 +305,7 @@
     "tag": "Nepal Tibet Floods",
     "tag_cn": "尼泊尔特大洪灾",
     "first_seen": "2026-08-25",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-24",
     "synonyms": [
       "尼泊尔洪灾",
       "西藏洪灾",
@@ -318,8 +318,8 @@
       "Nepal floods",
       "Tibet floods"
     ],
-    "desc": "Flash floods and debris flows destroyed Gyirong Port and hit China–Nepal border settlements from August 26, 2026. Nepal reported 1,454 dead and 4,718 missing by September 26; on December 3 it declared all 3,915 still missing dead. Tibet: 43 dead and 519 missing as of September 16.",
-    "desc_cn": "2026年8月26日起突发山洪与泥石流冲毁中尼边境吉隆口岸及沿线村镇。截至9月26日尼泊尔确认1454人死亡、4718人失踪；12月3日宣布失踪的3915人全部遇难。西藏43人死亡、519人失踪。"
+    "desc": "Flash floods and debris flows destroyed Gyirong Port and hit China–Nepal border settlements from August 26, 2026. Of 4,627 people reported dead or missing, 4,568 had been confirmed dead by December 23, 2026, after authorities declared another 541 missing people dead; 59 remain unaccounted for.",
+    "desc_cn": "2026年8月26日起突发山洪与泥石流冲毁中尼边境吉隆口岸及沿线村镇。灾害共造成4627人死亡或失踪，截至2026年12月23日已确认4568人死亡（尼方新认定541名失联者死亡），尚有59人下落不明。"
   },
   {
     "tag_id": 21,
@@ -564,15 +564,15 @@
     "tag": "SpaceX Starship",
     "tag_cn": "SpaceX星舰",
     "first_seen": "2026-05-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-24",
     "synonyms": [
       "星舰V3",
       "星舰第三代",
       "Starship version 3",
       "SpaceX Starship third gen"
     ],
-    "desc": "SpaceX’s fully reusable super-heavy launch vehicle, the largest rocket ever built, first flown in April 2023. The third-generation version debuted in May 2026; further test flights aim at operational missions such as Starlink V3 deployment.",
-    "desc_cn": "SpaceX研制的完全可复用超重型运载火箭，为史上最大火箭，2023年4月首飞。第三代星舰2026年5月首飞，后续试飞指向星链V3部署等实用化任务。"
+    "desc": "SpaceX’s fully reusable super-heavy launch vehicle, the largest rocket ever built, first flown in April 2023. On December 21-22, 2026, Flight 16 ended with both the Super Heavy booster and the Starship upper stage caught by tower arms, the first full recovery of an orbital launch system.",
+    "desc_cn": "SpaceX研制的完全可复用超重型运载火箭，史上最大火箭，2023年4月首飞。2026年12月21至22日第16次试飞中，助推器与飞船均被发射塔捕获，首次实现入轨火箭全回收。"
   },
   {
     "tag_id": 37,
@@ -2410,5 +2410,39 @@
     ],
     "desc": "Explosion at the Chinakuri No. 3 colliery in West Bengal's Paschim Bardhaman district on December 13, 2026, trapped more than 60 miners underground. By December 22, rescuers had recovered 36 bodies; 42 deaths were confirmed and about 20 workers remained missing as flooding blocked the search in deep sections.",
     "desc_cn": "2026年12月13日，印度西孟加拉邦西巴德哈曼县钦纳库里3号煤矿发生爆炸，60余名矿工被困井下。截至12月22日，救援人员已找到36具遗体，确认死亡42人，仍有约20人失踪；深部积水阻碍搜救。"
+  },
+  {
+    "tag_id": 153,
+    "tag": "Afghanistan Pakistan Strikes",
+    "tag_cn": "阿富汗巴基斯坦空袭",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "synonyms": [
+      "Afghanistan-Pakistan clashes",
+      "Af-Pak border strikes",
+      "阿巴冲突",
+      "巴阿空袭",
+      "阿富汗报复空袭",
+      "Pakistan Afghanistan border"
+    ],
+    "desc": "Reciprocal air strikes between Afghanistan and Pakistan in December 2026. Pakistan bombed camps in Paktika's Barmal district, saying it killed 19 militants, while Kabul reported 12 civilians dead; on December 23 Afghan aircraft struck a facility in North Waziristan that Kabul said held about 60 people, including Pakistani intelligence personnel.",
+    "desc_cn": "2026年12月，阿富汗与巴基斯坦互相发动跨境空袭。巴方空袭阿东部帕克提卡省巴尔马尔地区营地，称打死19名武装分子，阿方则称12名平民死亡；23日晚阿军空袭巴开伯尔-普什图省北瓦济里斯坦一处设施，称其中有约60人，包括巴情报人员。"
+  },
+  {
+    "tag_id": 154,
+    "tag": "UN Caretaker Secretary-General",
+    "tag_cn": "联合国代理秘书长",
+    "first_seen": "2026-12-24",
+    "last_seen": "2026-12-24",
+    "synonyms": [
+      "UN acting chief",
+      "UN Secretary-General transition",
+      "联合国代理秘书长任命",
+      "联合国秘书长交接",
+      "Pollard acting UN chief",
+      "古特雷斯卸任"
+    ],
+    "desc": "On December 23, 2026 the UN General Assembly appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general by acclamation, after the Security Council failed to agree on a nominee. Her tenure runs from January 1 to February 28, 2027, while the selection of a successor to Antonio Guterres continues.",
+    "desc_cn": "2026年12月23日，第81届联合国大会以鼓掌方式通过决议，任命主管管理战略、政策和合规事务的副秘书长凯瑟琳·波拉德为代理秘书长，任期自2027年1月1日至2月28日；因安理会未能就人选达成一致，下一任秘书长的遴选仍在继续。"
   }
 ]
