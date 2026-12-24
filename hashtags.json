@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -13,8 +13,8 @@
       "Russia-Ukraine war",
       "俄大规模打击乌克兰"
     ],
-    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Trilateral talks in Abu Dhabi ended Nov 11 with a prisoner swap. Nov 24 Zelensky confirmed striking Russian cargo ship Sparta II; Kyiv named Drapatyi commander-in-chief. On Dec 15 they began the war's largest prisoner swap, 500 each.",
-    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。俄美乌三方会谈11月11日在阿布扎比结束，达成换俘协议。11月24日泽连斯基证实乌方在芬兰湾袭击俄货船；乌任命德拉帕蒂为总司令。12月15日双方各换俘500人，规模空前。"
+    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. On Dec 15 the two sides began the war's largest prisoner swap, 500 each. Three holiday ceasefires were set for Dec 24–26, Dec 31–Jan 2 and Jan 6–8; the first began on Dec 24 with both sides alleging violations.",
+    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。12月15日双方各换俘500人，规模空前。俄方宣布12月24日至26日、12月31日至次年1月2日、1月6日至8日三轮节日停火，首轮开始后双方互指违约。"
   },
   {
     "tag_id": 2,
@@ -57,7 +57,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -78,15 +78,15 @@
       "伊朗化武指控",
       "Iran US Conflict"
     ],
-    "desc": "War begun February 28, 2026, when the US and Israel struck Iran. A Pakistan-brokered ceasefire began April 7–8; a US-Iran memorandum followed June 17. Fighting resumed in July; 81 US aircraft were lost or damaged by October 5. After a two-month lull, Iran struck Bahrain and the US hit an Iranian missile site Nov 17. Nov 22 Iran fired in Jordan; Netanyahu eyed unilateral strike. On Nov 27 Israel struck an Iranian airport, alleging chemical weapons. On Dec 1 Trump said the US no longer intends to reach a deal with Iran.",
-    "desc_cn": "2026年2月28日美以打击伊朗，伊朗在中东多地反击。4月7日至8日巴基斯坦斡旋停火，6月17日美伊签署谅解备忘录，7月战事重燃。截至10月5日美报告81架军机受损或被毁；11月17日伊朗再袭巴林，美军打击伊朗导弹阵地。 11月伊朗袭约旦；内塔尼亚胡考虑单独袭击。12月1日特朗普称已无意与伊达成协议。"
+    "desc": "War begun February 28, 2026, when the US and Israel struck Iran. A Pakistan-brokered ceasefire began April 7–8; a US-Iran memorandum followed June 17. Fighting resumed in July; 81 US aircraft were lost or damaged by October 5. After a two-month lull, Iran struck Bahrain and the US hit an Iranian missile site Nov 17. Nov 22 Iran fired in Jordan; Netanyahu eyed unilateral strike. On Nov 27 Israel struck an Iranian airport, alleging chemical weapons. On Dec 1 Trump said the US no longer intends to reach a deal with Iran. On Dec 22–23 he and new Israeli PM Gadi Eisenkot ruled out immediate new strikes.",
+    "desc_cn": "2026年2月28日美以打击伊朗，伊朗在中东多地反击。4月7日至8日巴基斯坦斡旋停火，6月17日美伊签署谅解备忘录，7月战事重燃。截至10月5日美报告81架军机受损或被毁；11月17日伊朗再袭巴林，美军打击伊朗导弹阵地。 11月伊朗袭约旦；内塔尼亚胡考虑单独袭击。12月1日特朗普称无意与伊达成协议；12月下旬他与以新总理艾森科特会晤，称暂无对伊军事行动计划。"
   },
   {
     "tag_id": 5,
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-25",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -95,8 +95,8 @@
       "霍尔木兹船只遇袭",
       "Strait of Hormuz blockade"
     ],
-    "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; tankers hit mines in October–November. On Dec 6–7 five tankers were reported ablaze and an LNG carrier was hit.",
-    "desc_cn": "2026年2月28日美以打击伊朗后，伊朗宣布封锁霍尔木兹海峡（约占全球五分之一石油贸易通道）。4月停火后部分恢复，7月战事重燃后再封；10月至11月多艘油轮触雷。12月6日至7日五艘油轮起火，一艘液化天然气船遇袭。"
+    "desc": "Disruption of the Strait of Hormuz, a route for a fifth of world oil, after Iran closed it following 2026 US-Israeli strikes. It reopened after the April ceasefire but closed again in July; tankers hit mines in October–November. On Dec 6–7 five tankers were reported ablaze and an LNG carrier was hit. On Dec 23–24, 12 vessels burned after hitting mines.",
+    "desc_cn": "2026年2月28日美以打击伊朗后，伊朗宣布封锁霍尔木兹海峡（约占全球五分之一石油贸易通道）。4月停火后部分恢复，7月战事重燃后再封；10月至11月多艘油轮触雷。12月6日至7日五艘油轮起火，一艘液化天然气船遇袭。12月23日至24日12艘船触雷起火。"
   },
   {
     "tag_id": 6,
@@ -2384,7 +2384,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2393,8 +2393,8 @@
       "众议院芯片法案",
       "S.6088"
     ],
-    "desc": "US law, the Export Controls Modernization Act of 2026 (S. 6088), that writes curbs on advanced AI chip sales to China into statute and extends them to chips used remotely in foreign data centres. The Senate passed it by unanimous consent on December 20, 2026, and the House approved it 331-0 the next day; it awaits the president's signature.",
-    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过，待总统签署生效。"
+    "desc": "US law, the Export Controls Modernization Act of 2026 (S. 6088), that writes curbs on advanced AI chip sales to China into statute and extends them to chips used remotely in foreign data centres. The Senate passed it by unanimous consent on December 20, 2026, and the House approved it 331-0 the next day. On December 23 Trump said he would sign it, and China vowed countermeasures.",
+    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过，12月23日特朗普表示将签署，中方称将坚决反制。"
   },
   {
     "tag_id": 152,
@@ -2444,5 +2444,37 @@
     ],
     "desc": "On December 23, 2026 the UN General Assembly appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general by acclamation, after the Security Council failed to agree on a nominee. Her tenure runs from January 1 to February 28, 2027, while the selection of a successor to Antonio Guterres continues.",
     "desc_cn": "2026年12月23日，第81届联合国大会以鼓掌方式通过决议，任命主管管理战略、政策和合规事务的副秘书长凯瑟琳·波拉德为代理秘书长，任期自2027年1月1日至2月28日；因安理会未能就人选达成一致，下一任秘书长的遴选仍在继续。"
+  },
+  {
+    "tag_id": 155,
+    "tag": "Kinshasa Floods",
+    "tag_cn": "金沙萨洪灾",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "synonyms": [
+      "刚果金洪灾",
+      "刚果（金）首都洪灾",
+      "DR Congo floods",
+      "Kinshasa flooding",
+      "Congo capital floods"
+    ],
+    "desc": "Days of torrential rain from December 21, 2026 caused floods and landslides in Kinshasa, capital of the Democratic Republic of the Congo, hitting the Matadi Mabala district hardest. As of December 24, at least 115 people were dead, 12 missing and over 5,600 households affected, per provincial health authorities.",
+    "desc_cn": "2026年12月21日起，刚果（金）首都金沙萨连日暴雨引发洪水和山体滑坡，马塔迪马巴拉区受灾最重。截至12月24日，洪灾已造成至少115人死亡、12人失踪，逾5600户家庭受灾。"
+  },
+  {
+    "tag_id": 156,
+    "tag": "Pakistan Funeral Bombing",
+    "tag_cn": "巴基斯坦葬礼恐袭",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "synonyms": [
+      "巴基斯坦葬礼爆炸",
+      "开伯尔葬礼袭击",
+      "Qambar Khel bombing",
+      "Khyber funeral blast",
+      "巴基斯坦西北部爆炸"
+    ],
+    "desc": "On December 24, 2026, a suicide bomber detonated an explosive vest among mourners at a funeral in Qambar Khel village, Khyber district, Khyber Pakhtunkhwa province, northwestern Pakistan. At least 27 people were killed and dozens wounded, one of the deadliest attacks in the country in recent years.",
+    "desc_cn": "2026年12月24日，巴基斯坦西北部开伯尔-普什图省开伯尔地区甘巴尔凯勒村一场葬礼遭自杀式炸弹袭击，袭击者在哀悼人群中引爆炸弹背心，造成至少27人死亡、数十人受伤，为该国近年最致命的袭击之一。"
   }
 ]
