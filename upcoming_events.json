@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -646,6 +646,29 @@
       "url": "https://www.masters.com/"
     },
     {
+      "id": "top-france-presidential-election-202704",
+      "category": "Top",
+      "name": {
+        "zh": "法国总统选举",
+        "en": "French Presidential Election"
+      },
+      "summary": {
+        "zh": "马克龙任期届满，法国选举新总统；首轮投票定于4月11日，第二轮4月25日举行。",
+        "en": "France elects a successor to Emmanuel Macron; the first round is set for April 11, with a runoff on April 25."
+      },
+      "location": {
+        "zh": "法国",
+        "en": "France"
+      },
+      "start_date": "2027-04-11",
+      "end_date": "2027-04-25",
+      "date_label": {
+        "zh": "2027年4月11日、25日（两轮投票）",
+        "en": "Apr 11 & Apr 25, 2027"
+      },
+      "url": "https://www.elysee.fr/"
+    },
+    {
       "id": "top-imf-world-bank-spring-meetings-202704",
       "category": "Top",
       "name": {
@@ -690,29 +713,6 @@
         "en": "Apr 18, 2027"
       },
       "url": "https://www.stdaily.com/web/gdxw/2026-08/24/content_568856.html"
-    },
-    {
-      "id": "top-france-presidential-election-202704",
-      "category": "Top",
-      "name": {
-        "zh": "法国总统选举",
-        "en": "French Presidential Election"
-      },
-      "summary": {
-        "zh": "马克龙任期届满，法国选举新总统；首轮投票定于4月18日，第二轮5月2日举行。",
-        "en": "France elects a successor to Emmanuel Macron; the first round is set for April 18, with a runoff on May 2."
-      },
-      "location": {
-        "zh": "法国",
-        "en": "France"
-      },
-      "start_date": "2027-04-18",
-      "end_date": "2027-05-02",
-      "date_label": {
-        "zh": "2027年4月18日、5月2日（两轮投票）",
-        "en": "Apr 18 & May 2, 2027"
-      },
-      "url": "https://www.elysee.fr/"
     },
     {
       "id": "tech-shanghai-auto-show-202612",
