@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -21,7 +21,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -42,7 +42,7 @@
     "tag": "Sudan Civil War",
     "tag_cn": "苏丹内战",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-26",
     "synonyms": [
       "苏丹冲突",
       "苏丹武装冲突",
@@ -141,7 +141,7 @@
     "tag": "Korean Peninsula Tensions",
     "tag_cn": "朝鲜半岛局势",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "synonyms": [
       "朝韩紧张",
       "朝鲜导弹试射",
@@ -2018,7 +2018,7 @@
     "tag": "South Africa mass shootings",
     "tag_cn": "南非连环枪击案",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-21",
+    "last_seen": "2026-12-26",
     "synonyms": [
       "南非大规模枪击",
       "South Africa shootings",
