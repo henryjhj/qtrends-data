@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -21,7 +21,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -34,15 +34,15 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,962 dead by December 23, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月23日加沙累计死亡74962人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,982 dead and 176,786 wounded by December 26, 2026; UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月26日加沙累计死亡74982人、受伤176786人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
     "tag": "Sudan Civil War",
     "tag_cn": "苏丹内战",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "苏丹冲突",
       "苏丹武装冲突",
@@ -57,7 +57,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -141,7 +141,7 @@
     "tag": "Korean Peninsula Tensions",
     "tag_cn": "朝鲜半岛局势",
     "first_seen": "2026-01-01",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "朝韩紧张",
       "朝鲜导弹试射",
@@ -805,7 +805,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -815,8 +815,8 @@
       "胡塞袭击沙特军事基地",
       "Houthi attack Saudi base"
     ],
-    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port.",
-    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。"
+    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port. On Dec 26 a Houthi drone struck a school in government-held Taiz, killing 7 civilians and wounding 60.",
+    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。12月26日胡塞无人机袭击政府控制的塔伊兹一所学校，致7名平民死亡、60人受伤。"
   },
   {
     "tag_id": 54,
@@ -2384,7 +2384,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2476,5 +2476,22 @@
     ],
     "desc": "On December 24, 2026, a suicide bomber detonated an explosive vest among mourners at a funeral in Qambar Khel village, Khyber district, Khyber Pakhtunkhwa province, northwestern Pakistan. At least 27 people were killed and dozens wounded, one of the deadliest attacks in the country in recent years.",
     "desc_cn": "2026年12月24日，巴基斯坦西北部开伯尔-普什图省开伯尔地区甘巴尔凯勒村一场葬礼遭自杀式炸弹袭击，袭击者在哀悼人群中引爆炸弹背心，造成至少27人死亡、数十人受伤，为该国近年最致命的袭击之一。"
+  },
+  {
+    "tag_id": 157,
+    "tag": "US Cuba Military Threat",
+    "tag_cn": "美国古巴军事危机",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "synonyms": [
+      "US Cuba crisis",
+      "Cuba military intervention",
+      "美国对古巴动武",
+      "特朗普古巴行动",
+      "Cuba regime change",
+      "古巴政权更迭"
+    ],
+    "desc": "US campaign in 2026 to oust Cuba's communist leadership. In December The Atlantic reported a Pentagon plan to remove the leadership was ready, pending approval by Trump and Secretary of State Rubio. Drills near the island drew Brazil's condemnation on Dec 23; Trinidad and Tobago pulled its diplomats on Dec 24; Trump said a decision is weeks away.",
+    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月《大西洋月刊》披露，五角大楼针对古巴领导层的军事方案已就绪，待特朗普与国务卿鲁比奥批准，美方并要求古巴领导人在年底前离境。美军在古巴附近军演，巴西12月23日谴责，特立尼达和多巴哥24日撤回外交官，特朗普称将在数周内决定是否动武。"
   }
 ]
