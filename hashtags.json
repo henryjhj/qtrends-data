@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -196,14 +196,14 @@
     "tag": "DRC Ebola Outbreak",
     "tag_cn": "刚果埃博拉疫情",
     "first_seen": "2026-09-02",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "刚果金埃博拉",
       "DR Congo Ebola",
       "DRC Ebola epidemic"
     ],
-    "desc": "Ebola outbreak declared in DR Congo on May 15, 2026; WHO declared an international emergency May 17. By December 9, 13,037 cases and 6,495 deaths were recorded in eight provinces, with imported cases in Kenya and Nigeria. No approved vaccine.",
-    "desc_cn": "2026年5月15日刚果（金）宣布暴发布恩迪布焦型埃博拉疫情，5月17日世卫组织宣布为国际关注的突发公共卫生事件。截至12月9日累计确诊13037例、死亡6495例，波及8省。无获批疫苗或疗法，为史上第二大埃博拉疫情。"
+    "desc": "Ebola outbreak declared in DR Congo on May 15, 2026; WHO declared an international emergency May 17. By December 27, 14,001 cases and 7,066 deaths were recorded in eight provinces, with imported cases in Kenya and Nigeria. No approved vaccine.",
+    "desc_cn": "2026年5月15日刚果（金）宣布暴发布恩迪布焦型埃博拉疫情，5月17日世卫组织宣布为国际关注的突发公共卫生事件。截至12月27日累计确诊14001例、死亡7066例，波及8省。无获批疫苗或疗法，为史上第二大埃博拉疫情。"
   },
   {
     "tag_id": 14,
@@ -714,7 +714,7 @@
     "tag": "Super El Nino",
     "tag_cn": "超级厄尔尼诺",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "超强厄尔尼诺",
       "东南亚雾霾",
@@ -805,7 +805,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1765,7 +1765,7 @@
     "tag": "Serbia Election Vucic Concedes",
     "tag_cn": "塞尔维亚大选变天",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-10-27",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "武契奇承认败选",
       "Vucic concedes defeat",
@@ -1809,7 +1809,7 @@
     "tag": "Israel Election 2026",
     "tag_cn": "以色列大选",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "以色列议会选举",
       "Israel parliamentary election",
@@ -2384,7 +2384,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2393,8 +2393,8 @@
       "众议院芯片法案",
       "S.6088"
     ],
-    "desc": "US law, the Export Controls Modernization Act of 2026 (S. 6088), that writes curbs on advanced AI chip sales to China into statute and extends them to chips used remotely in foreign data centres. The Senate passed it by unanimous consent on December 20, 2026, and the House approved it 331-0 the next day. On December 23 Trump said he would sign it, and China vowed countermeasures.",
-    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过，12月23日特朗普表示将签署，中方称将坚决反制。"
+    "desc": "US Export Controls Modernization Act of 2026 (S. 6088), curbing advanced AI chip sales to China and remote chip use abroad. The Senate passed it unanimously on December 20, 2026, and the House approved it 331-0 the next day. On December 27 Trump refused to sign it but allowed it to become law on January 1, 2027; China vowed countermeasures.",
+    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过。12月27日特朗普拒绝签署，但允许法案于2027年1月1日生效；中方称将坚决反制。"
   },
   {
     "tag_id": 152,
@@ -2482,7 +2482,7 @@
     "tag": "US Cuba Military Threat",
     "tag_cn": "美国古巴军事危机",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "synonyms": [
       "US Cuba crisis",
       "Cuba military intervention",
