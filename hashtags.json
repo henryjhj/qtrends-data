@@ -714,7 +714,7 @@
     "tag": "Super El Nino",
     "tag_cn": "超级厄尔尼诺",
     "first_seen": "2026-09-03",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "超强厄尔尼诺",
       "东南亚雾霾",
@@ -805,7 +805,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -1765,7 +1765,7 @@
     "tag": "Serbia Election Vucic Concedes",
     "tag_cn": "塞尔维亚大选变天",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "武契奇承认败选",
       "Vucic concedes defeat",
@@ -1780,8 +1780,8 @@
       "塞尔维亚政权更迭",
       "Serbia power change"
     ],
-    "desc": "Serbia’s snap parliamentary election on October 25, 2026 saw Vucic concede defeat, ending SNS rule since 2012. The student-led “Students Win” list was projected to take 135-140 of 250 seats; Vucic had dissolved parliament on September 9.",
-    "desc_cn": "塞尔维亚2026年10月25日举行提前议会选举，领导人武契奇当晚承认由前进党主导的选举名单败选，结束该党自2012年起的执政。学生团体推动的“学生名单－学生获胜”预计获250席中的135至140席，武契奇名单约获105席。"
+    "desc": "Serbia's 2026 political transition: Vucic conceded the October 25 snap parliamentary election, ending SNS rule since 2012, as the student-led 'Students Win' list took 135-140 of 250 seats. On December 27 student-backed Radomir Saicic won the presidency with 84.8% on a 33% turnout.",
+    "desc_cn": "塞尔维亚2026年政权更替：武契奇在10月25日提前议会选举中承认败选，结束前进党自2012年的执政，“学生名单－学生获胜”获250席中的135至140席。12月27日，该团体推举的萨伊契奇以84.8%得票率首轮当选总统。"
   },
   {
     "tag_id": 117,
@@ -2384,7 +2384,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2433,7 +2433,7 @@
     "tag": "UN Caretaker Secretary-General",
     "tag_cn": "联合国代理秘书长",
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "UN acting chief",
       "UN Secretary-General transition",
@@ -2482,7 +2482,7 @@
     "tag": "US Cuba Military Threat",
     "tag_cn": "美国古巴军事危机",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "synonyms": [
       "US Cuba crisis",
       "Cuba military intervention",
@@ -2491,7 +2491,24 @@
       "Cuba regime change",
       "古巴政权更迭"
     ],
-    "desc": "US campaign in 2026 to oust Cuba's communist leadership. In December The Atlantic reported a Pentagon plan to remove the leadership was ready, pending approval by Trump and Secretary of State Rubio. Drills near the island drew Brazil's condemnation on Dec 23; Trinidad and Tobago pulled its diplomats on Dec 24; Trump said a decision is weeks away.",
-    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月《大西洋月刊》披露，五角大楼针对古巴领导层的军事方案已就绪，待特朗普与国务卿鲁比奥批准，美方并要求古巴领导人在年底前离境。美军在古巴附近军演，巴西12月23日谴责，特立尼达和多巴哥24日撤回外交官，特朗普称将在数周内决定是否动武。"
+    "desc": "The 2026 US campaign to oust Cuba's communist leadership escalated into open war on December 28, when US aircraft struck a naval shipyard at Havana's port, which Trump said housed an offensive drone and missile programme. Cuba severed diplomatic ties, expelled US diplomats and demanded an emergency UN Security Council session; China, Brazil, Mexico and EU states condemned the strikes. Havana reported one injury.",
+    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月28日美军空袭哈瓦那港口军事设施与船坞，特朗普称该处研发攻击型无人机与导弹。古巴宣布与美国断交、要求美外交官离境并推动安理会紧急会议，中国、巴西、墨西哥及欧盟多国谴责，古方称1人受伤。"
+  },
+  {
+    "tag_id": 158,
+    "tag": "Russian Missile Over Finland",
+    "tag_cn": "俄导弹侵犯芬兰领空",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "synonyms": [
+      "Russian cruise missile Finland",
+      "Finland airspace violation",
+      "俄巡航导弹入芬兰",
+      "芬兰击落俄导弹",
+      "Kh-101 Finland",
+      "俄军机侵犯芬兰领空"
+    ],
+    "desc": "On December 23, 2026 a Russian Kh-101 cruise missile aimed at Ukraine crossed into southeastern Finland and was shot down by Finnish fighter jets, the first hostile fire inside Finnish territory since World War II. NATO condemned the incursion. On December 28 Putin told President Stubb it was unintentional, citing a technical malfunction.",
+    "desc_cn": "2026年12月23日，一枚射向乌克兰的俄军Kh-101巡航导弹偏离航线进入芬兰东南部领空，芬兰战机在林地将其击落，为二战以来芬兰首次在本国领土对敌对目标开火。北约谴责此次侵犯。12月28日普京致电芬兰总统斯图布，承认事件系技术故障导致的意外，并承诺调查、防止重演。"
   }
 ]
