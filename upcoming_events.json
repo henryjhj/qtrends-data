@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "events": [
     {
       "id": "top-us-funding-deadline-202612",
@@ -253,6 +253,29 @@
         "en": "Jan 21, 2027"
       },
       "url": "https://www.consilium.europa.eu/en/meetings/european-council/"
+    },
+    {
+      "id": "top-germany-presidential-election-202612",
+      "category": "Top",
+      "name": {
+        "zh": "德国联邦总统选举",
+        "en": "German Federal Presidential Election"
+      },
+      "summary": {
+        "zh": "德国联邦大会选举新任联邦总统，现任总统施泰因迈尔的任期于2027年3月结束。",
+        "en": "Germany's Federal Convention meets to elect the next federal president; incumbent Frank-Walter Steinmeier's term ends in March 2027."
+      },
+      "location": {
+        "zh": "柏林，德国",
+        "en": "Berlin, Germany"
+      },
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_label": {
+        "zh": "2027年1月30日",
+        "en": "Jan 30, 2027"
+      },
+      "url": "https://www.bundestag.de/parlament/aufgaben/bundesversammlung/wahl-des-bundespraesidenten-250722"
     },
     {
       "id": "tech-web-summit-qatar-202701",
