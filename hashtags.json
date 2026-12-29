@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -13,15 +13,15 @@
       "Russia-Ukraine war",
       "俄大规模打击乌克兰"
     ],
-    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. On Dec 15 the two sides began the war's largest prisoner swap, 500 each. Three holiday ceasefires were set for Dec 24–26, Dec 31–Jan 2 and Jan 6–8; the first began on Dec 24 with both sides alleging violations.",
-    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。12月15日双方各换俘500人，规模空前。俄方宣布12月24日至26日、12月31日至次年1月2日、1月6日至8日三轮节日停火，首轮开始后双方互指违约。"
+    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Under a US-brokered Abu Dhabi accord, the war's largest prisoner swap, 1,400 troops, was due in Belarus on Dec 30-31, when a 48-hour New Year ceasefire was to begin. Two earlier truces were set for Dec 24-26 and Jan 6-8; the first began on Dec 24 with both sides alleging violations.",
+    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。据美国斡旋的阿布扎比协议，规模最大的换俘（1400人）定于12月30日至31日在白俄罗斯完成，48小时新年停火同期启动。此前宣布12月24日至26日、1月6日至8日停火，首轮开始后双方互指违约。"
   },
   {
     "tag_id": 2,
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -34,8 +34,8 @@
       "加沙种族灭绝",
       "Gaza genocide"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza recorded 74,982 dead and 176,786 wounded by December 26, 2026; UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月26日加沙累计死亡74982人、受伤176786人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza's health ministry recorded 75,002 dead and 176,817 wounded by December 29, 2026; a UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月29日加沙累计死亡75002人、受伤176817人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
@@ -86,7 +86,7 @@
     "tag": "Strait of Hormuz Crisis",
     "tag_cn": "霍尔木兹海峡危机",
     "first_seen": "2026-03-01",
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "霍尔木兹海峡关闭",
       "霍尔木兹危机",
@@ -777,7 +777,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -2071,15 +2071,15 @@
     "tag": "Spain General Election",
     "tag_cn": "西班牙大选",
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-05",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "Spain election 2026",
       "Spanish election",
       "西班牙议会选举",
       "人民党胜选"
     ],
-    "desc": "Spain's parliamentary election held November 29, 2026. The conservative People's Party won the most seats but not a majority, ending eight years of Socialist government under Pedro Sánchez and requiring support from the far-right Vox to govern.",
-    "desc_cn": "西班牙于2026年11月29日举行议会选举。右翼人民党获最多议席但未过半，结束桑切斯领导的工人社会党八年执政，并需极右翼呼声党支持组阁。"
+    "desc": "Spain's parliamentary election held November 29, 2026. The conservative People's Party won the most seats but not a majority, ending eight years of Socialist rule under Pedro Sánchez. On December 29 King Felipe VI named PP leader Feijóo prime ministerial candidate, pending a confidence vote.",
+    "desc_cn": "西班牙11月29日举行议会选举，右翼人民党获最多议席但未过半，结束工人社会党八年执政。12月29日国王费利佩六世提名人民党领袖费霍为首相候选人，待众议院信任投票。"
   },
   {
     "tag_id": 138,
@@ -2230,7 +2230,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2263,7 +2263,7 @@
     "tag": "US Cuba Military Threat",
     "tag_cn": "美国古巴军事危机",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "synonyms": [
       "US Cuba crisis",
       "Cuba military intervention",
@@ -2272,7 +2272,7 @@
       "Cuba regime change",
       "古巴政权更迭"
     ],
-    "desc": "The 2026 US campaign to oust Cuba's communist leadership escalated into open war on December 28, when US aircraft struck a naval shipyard at Havana's port, which Trump said housed an offensive drone and missile programme. Cuba severed diplomatic ties, expelled US diplomats and demanded an emergency UN Security Council session; China, Brazil, Mexico and EU states condemned the strikes. Havana reported one injury.",
-    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月28日美军空袭哈瓦那港口军事设施与船坞，特朗普称该处研发攻击型无人机与导弹。古巴宣布与美国断交、要求美外交官离境并推动安理会紧急会议，中国、巴西、墨西哥及欧盟多国谴责，古方称1人受伤。"
+    "desc": "The 2026 US campaign to oust Cuba's communist leadership became open war on Dec 28, when US aircraft struck a naval shipyard at Havana's port, said to house a drone programme. Cuba severed ties and put forces on full alert. At an emergency Security Council session on December 29, Secretary-General Guterres called them a breach of international law; China, Russia and Brazil condemned the strikes while Britain and France withheld support. Trump said he would act further only if Cuba retaliated.",
+    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月28日美军空袭哈瓦那港口船坞，特朗普称该处研发攻击型无人机。古巴宣布断交、军队进入全面战备。12月29日安理会紧急会议上，秘书长古特雷斯谴责空袭违反国际法，中俄及巴西谴责，英法表示不支持；美方称仅在古巴报复时才会再动武。"
   }
 ]
