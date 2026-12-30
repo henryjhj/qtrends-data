@@ -1552,8 +1552,8 @@
   },
   {
     "tag_id": 106,
-    "tag": "Other AI news",
-    "tag_cn": "AI其它",
+    "tag": "AI General",
+    "tag_cn": "AI综合",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
     "synonyms": [
@@ -1562,8 +1562,8 @@
       "Other AI updates",
       "Miscellaneous AI news"
     ],
-    "desc": "Umbrella category collecting miscellaneous artificial intelligence developments that do not fit other dedicated AI topics, such as industry dynamics, research notes and usage tips.",
-    "desc_cn": "用于归类不属于其他专门AI话题的零散人工智能动态，如行业动态、问题研究与使用技巧等。"
+    "desc": "General coverage of artificial intelligence as a whole, spanning flagship model launches, product rollouts, corporate strategy and public debate across the AI industry.",
+    "desc_cn": "人工智能领域的综合动态，涵盖主流模型发布、产品落地、企业战略与行业讨论等AI整体进展。"
   },
   {
     "tag_id": 107,
