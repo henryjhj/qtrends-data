@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -13,8 +13,8 @@
       "Russia-Ukraine war",
       "俄大规模打击乌克兰"
     ],
-    "desc": "Armed conflict begun in 2014 with Russia’s annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Under a US-brokered Abu Dhabi accord, the war's largest prisoner swap, 1,400 troops, was due in Belarus on Dec 30-31, when a 48-hour New Year ceasefire was to begin. Two earlier truces were set for Dec 24-26 and Jan 6-8; the first began on Dec 24 with both sides alleging violations.",
-    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。据美国斡旋的阿布扎比协议，规模最大的换俘（1400人）定于12月30日至31日在白俄罗斯完成，48小时新年停火同期启动。此前宣布12月24日至26日、1月6日至8日停火，首轮开始后双方互指违约。"
+    "desc": "Armed conflict begun in 2014 with Russia's annexation of Crimea and the Donbas war. Russia launched a full-scale invasion on Feb 24, 2022. The UN counted 15,000 civilian deaths by Dec 2025. Under a US- and UAE-brokered accord, Russia and Ukraine exchanged 350 prisoners each in Belarus on Dec 30, completing the third phase of the war's largest swap. A 48-hour New Year ceasefire took effect at 00:01 Moscow time on Dec 31, after both sides traded long-range strikes; Moscow and Washington agreed to new talks in Abu Dhabi in January.",
+    "desc_cn": "2014年俄吞并克里米亚引发顿巴斯战事，2022年2月24日全面入侵。联合国统计截至2025年底乌平民死亡近1.5万人。经美国、阿联酋斡旋，俄乌12月30日在白俄罗斯各移交350名战俘，完成最大规模换俘第三阶段。48小时新年停火于12月31日莫斯科时间0时01分生效，此前双方互施远程打击。俄美商定明年1月在阿布扎比举行新一轮谈判。"
   },
   {
     "tag_id": 2,
@@ -160,7 +160,7 @@
     "tag": "Israel Lebanon Strikes",
     "tag_cn": "以黎冲突",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-31",
     "synonyms": [
       "以黎战争",
       "以色列黎巴嫩冲突",
@@ -777,7 +777,7 @@
     "tag": "Houthi Yemen Offensive",
     "tag_cn": "胡塞也门攻势",
     "first_seen": "2026-09-11",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "synonyms": [
       "胡塞武装进攻",
       "红海航运危机",
@@ -787,8 +787,8 @@
       "胡塞袭击沙特军事基地",
       "Houthi attack Saudi base"
     ],
-    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port. On Dec 26 a Houthi drone struck a school in government-held Taiz, killing 7 civilians and wounding 60.",
-    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。12月26日胡塞无人机袭击政府控制的塔伊兹一所学校，致7名平民死亡、60人受伤。"
+    "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port. On Dec 26 a Houthi drone struck a school in government-held Taiz, killing 7 civilians and wounding 60. On Dec 30 a Houthi missile struck a community in Taiz province, wounding over 40 civilians, while Houthi media said a Saudi-led strike on the Red Sea port of Mocha killed 30.",
+    "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。12月26日胡塞无人机袭击政府控制的塔伊兹一所学校，致7名平民死亡、60人受伤。12月30日胡塞导弹袭击塔伊兹省一社区，致40余人受伤；胡塞媒体称沙特空袭红海港口穆哈致30人死亡。"
   },
   {
     "tag_id": 54,
@@ -2230,7 +2230,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2239,8 +2239,8 @@
       "众议院芯片法案",
       "S.6088"
     ],
-    "desc": "US Export Controls Modernization Act of 2026 (S. 6088), curbing advanced AI chip sales to China and remote chip use abroad. The Senate passed it unanimously on December 20, 2026, and the House approved it 331-0 the next day. On December 27 Trump refused to sign it but allowed it to become law on January 1, 2027; China vowed countermeasures.",
-    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），将对华先进AI芯片销售限制写入法律，并把管控延伸至境外数据中心内的远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过。12月27日特朗普拒绝签署，但允许法案于2027年1月1日生效；中方称将坚决反制。"
+    "desc": "US Export Controls Modernization Act of 2026 (S. 6088), curbing advanced AI chip sales to China and remote chip use abroad. The Senate passed it unanimously on December 20, 2026; the House approved it 331-0 the next day. Trump declined to sign it but let it become law on January 1, 2027; on December 30 he said he would sign it. China said enforcement would disrupt global supply chains and urged a veto.",
+    "desc_cn": "美国《2026年出口管制现代化法案》（S.6088），限制对华先进AI芯片销售并把管控延伸至境外数据中心远程算力租用。参议院2026年12月20日一致通过，众议院次日以331票赞成、0票反对通过。特朗普一度拒签而任由法案于2027年1月1日生效，12月30日又称将签署。中方警告实施该管制将扰乱全球供应链，并敦促美方勿签。"
   },
   {
     "tag_id": 156,
@@ -2263,7 +2263,7 @@
     "tag": "US Cuba Military Threat",
     "tag_cn": "美国古巴军事危机",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "synonyms": [
       "US Cuba crisis",
       "Cuba military intervention",
@@ -2272,7 +2272,23 @@
       "Cuba regime change",
       "古巴政权更迭"
     ],
-    "desc": "The 2026 US campaign to oust Cuba's communist leadership became open war on Dec 28, when US aircraft struck a naval shipyard at Havana's port, said to house a drone programme. Cuba severed ties and put forces on full alert. At an emergency Security Council session on December 29, Secretary-General Guterres called them a breach of international law; China, Russia and Brazil condemned the strikes while Britain and France withheld support. Trump said he would act further only if Cuba retaliated.",
-    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月28日美军空袭哈瓦那港口船坞，特朗普称该处研发攻击型无人机。古巴宣布断交、军队进入全面战备。12月29日安理会紧急会议上，秘书长古特雷斯谴责空袭违反国际法，中俄及巴西谴责，英法表示不支持；美方称仅在古巴报复时才会再动武。"
+    "desc": "The 2026 US campaign to oust Cuba's communist leadership became open war on Dec 28, when US aircraft dropped 32 precision-guided bombs on a naval shipyard at Havana's port. Cuba severed ties and put forces on alert. At an emergency Security Council session on Dec 29, Secretary-General Guterres called the strikes a breach of international law; China, Russia and Brazil condemned them while Britain and France withheld support. On Dec 30 Trump told Congress the strike was limited and measured, and said it sought democratic change, not control; Havana denied any talks and vowed never to kneel.",
+    "desc_cn": "特朗普政府2026年推动古巴政权更迭的行动。12月28日美军向哈瓦那港口船坞投下32枚精确制导炸弹。古巴宣布断交、军队全面战备。12月29日安理会紧急会议上，古特雷斯谴责空袭违反国际法，中俄及巴西谴责，英法不支持。12月30日特朗普通知国会称空袭“有限、有度”，美方称寻求古巴民主变革而非控制，古巴否认谈判并誓言不屈服。"
+  },
+  {
+    "tag_id": 158,
+    "tag": "Mozambique Church Massacre",
+    "tag_cn": "莫桑比克教堂屠杀",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "synonyms": [
+      "Mozambique beheadings",
+      "Niassa chapel attack",
+      "莫桑比克基督徒遇害",
+      "尼亚萨省教堂袭击",
+      "Mozambique church attack"
+    ],
+    "desc": "On 20 December 2026 gunmen stormed a Catholic chapel at Manlia, Niassa Province, Mozambique, during prayers, killing two people and abducting 34 men whose beheaded bodies were found by 27 December. The Bishop of Lichinga said others were seized and the toll would rise. No group claimed it; Islamist insurgents have fought in the region since 2017.",
+    "desc_cn": "2026年12月20日，武装分子在莫桑比克北部尼亚萨省尼佩佩地区曼利亚村一座天主教堂祈祷时发动袭击，枪杀2人并掳走34名男子，其遗体于12月27日被发现时已被斩首。利欣加主教称仍有多人被掳，死亡人数可能上升。尚无组织宣称负责；该地区自2017年起受伊斯兰极端武装叛乱影响。"
   }
 ]
