@@ -1562,8 +1562,8 @@
       "Other AI updates",
       "Miscellaneous AI news"
     ],
-    "desc": "General coverage of artificial intelligence as a whole, spanning flagship model launches, product rollouts, corporate strategy and public debate across the AI industry.",
-    "desc_cn": "人工智能领域的综合动态，涵盖主流模型发布、产品落地、企业战略与行业讨论等AI整体进展。"
+    "desc": "Artificial intelligence, above all large language models: neural networks trained on massive text corpora that generate, summarize and reason over language. ChatGPT's launch in November 2022 pushed generative AI into mainstream use, and in the past two years models have moved to multimodal input and autonomous agents, with OpenAI, Google, Anthropic and DeepSeek shipping new versions almost monthly.",
+    "desc_cn": "人工智能，尤以大语言模型为代表：在海量文本语料上训练的神经网络，能够生成、总结并推理语言。2022年11月ChatGPT发布后，生成式AI进入主流应用；近两年模型能力进一步扩展到多模态输入与自主智能体，OpenAI、谷歌、Anthropic、DeepSeek等厂商几乎每月都推出新版本。"
   },
   {
     "tag_id": 107,
