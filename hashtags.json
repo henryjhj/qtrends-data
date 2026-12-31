@@ -28,11 +28,7 @@
       "Gaza conflict",
       "Israel-Hamas war",
       "加沙空袭",
-      "Gaza air strikes",
-      "联合国加沙种族灭绝报告",
-      "UN Gaza genocide report",
-      "加沙种族灭绝",
-      "Gaza genocide"
+      "Gaza air strikes"
     ],
     "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza's health ministry recorded 75,002 dead and 176,817 wounded by December 29, 2026; a UN inquiry found genocide ongoing.",
     "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月29日加沙累计死亡75002人、受伤176817人；联合国调查委员会称加沙种族灭绝仍在持续。"
@@ -64,18 +60,6 @@
       "美以伊冲突",
       "Iran-US war",
       "US-Israel-Iran war",
-      "伊朗战争",
-      "Operation Epic Fury",
-      "史诗怒火行动",
-      "美军再袭伊朗",
-      "US-Iran strikes",
-      "美伊互袭",
-      "伊朗导弹袭约旦",
-      "Iran missile attack Jordan",
-      "内塔尼亚胡考虑单独袭伊朗",
-      "伊朗机场遭袭",
-      "Israel Iran chemical weapons",
-      "伊朗化武指控",
       "Iran US Conflict"
     ],
     "desc": "War begun February 28, 2026, when the US and Israel struck Iran. A Pakistan-brokered ceasefire began April 7–8; a US-Iran memorandum followed June 17. Fighting resumed in July; 81 US aircraft were lost or damaged by October 5. After a two-month lull, Iran struck Bahrain and the US hit an Iranian missile site Nov 17. Nov 22 Iran fired in Jordan; Netanyahu eyed unilateral strike. On Nov 27 Israel struck an Iranian airport, alleging chemical weapons. On Dec 1 Trump said the US no longer intends to reach a deal with Iran. On Dec 22–23 he and new Israeli PM Gadi Eisenkot ruled out immediate new strikes.",
@@ -109,9 +93,7 @@
       "两岸局势",
       "Taiwan Strait crisis",
       "Cross-Strait tensions",
-      "China Coast Guard patrol",
       "中国海警执法巡查",
-      "Taiwan east coast patrol",
       "台湾岛以东巡查"
     ],
     "desc": "Relations between mainland China and Taiwan, governed separately since the ROC government relocated to Taiwan in 1949. Beijing claims the island and has not renounced force; Taipei rejects the claim. PLA activity near Taiwan has grown.",
@@ -129,9 +111,7 @@
       "South China Sea tensions",
       "Ren'ai Reef standoff",
       "美舰闯仙宾礁",
-      "USS Charleston intrusion",
-      "菲澳防务合作协议",
-      "Philippines Australia defense deal"
+      "菲澳防务合作协议"
     ],
     "desc": "Rival claims of China, the Philippines, Vietnam, Malaysia, Brunei and Taiwan; flashpoints include Scarborough Shoal and Second Thomas Shoal. A 2016 arbitral tribunal rejected China’s historic-rights claims in its nine-dash line; Beijing rejects it.",
     "desc_cn": "中国与菲律宾、越南、马来西亚、文莱及台湾地区在南海存在岛礁与海域主权重叠主张，黄岩岛、仁爱礁为主要摩擦点。2016年南海仲裁案裁决否定中国“九段线”内的历史性权利主张，中方不接受该裁决。"
@@ -148,8 +128,6 @@
       "North Korea tensions",
       "DPRK missile launches",
       "特朗普金正恩会面",
-      "Trump Kim meeting 2026",
-      "金正恩特朗普会谈",
       "潜射巡航导弹试射"
     ],
     "desc": "Korea has been divided since 1945, with separate states founded in 1948. The 1950–53 Korean War ended in an armistice, not a peace treaty. Key issues: North Korea’s nuclear and missile programs, sanctions and US-South Korea exercises.",
@@ -166,10 +144,6 @@
       "以色列黎巴嫩冲突",
       "Lebanon war",
       "Israel-Lebanon conflict",
-      "以色列黎南驻军",
-      "Israel south Lebanon presence",
-      "以色列扩大黎南占领",
-      "Israel expands south Lebanon zone",
       "以军空袭黎巴嫩南部",
       "Israeli strikes south Lebanon"
     ],
@@ -232,8 +206,7 @@
       "ICE raids",
       "NYC immigration arrests",
       "ICE枪杀委内瑞拉男子",
-      "ICE officer shooting charged",
-      "ICE Venezuela man shooting"
+      "ICE officer shooting charged"
     ],
     "desc": "US Immigration and Customs Enforcement, created in 2003 under the Department of Homeland Security, handles immigration enforcement and deportation. Since early 2026 it has run large operations in several states, with mass arrests and multiple deaths.",
     "desc_cn": "美国移民和海关执法局（ICE）成立于2003年，隶属国土安全部，负责移民执法与遣返。2026年初以来在多州开展大规模行动，大量抓捕和驱逐移民，引发冲突并造成多人死亡。"
@@ -294,12 +267,8 @@
     "synonyms": [
       "尼泊尔洪灾",
       "西藏洪灾",
-      "喜马拉雅洪灾",
       "尼泊尔西藏洪灾",
       "尼泊尔大洪水",
-      "尼泊尔山洪",
-      "尼泊尔泥石流",
-      "尼中边境洪灾",
       "Nepal floods",
       "Tibet floods"
     ],
@@ -318,8 +287,7 @@
       "全球债券市场危机",
       "Bond market crash",
       "Global bond selloff",
-      "Bond market rout",
-      "bond market wildfire"
+      "Bond market rout"
     ],
     "desc": "Sharp selloff in government bonds worldwide in 2026, driven by persistent inflation, high interest rates and geopolitical risk, pushing up long-term yields and government borrowing costs, notably in the US and UK.",
     "desc_cn": "2026年全球政府债券遭大幅抛售，诱因包括通胀黏性、高利率与地缘风险，推高长期收益率及政府借贷成本，美国和英国尤为明显。"
@@ -351,7 +319,6 @@
       "美联储利率政策",
       "Fed rate cuts",
       "Fed rate hikes",
-      "Federal Reserve easing",
       "Federal Reserve monetary policy"
     ],
     "desc": "The US central bank steers policy through the federal funds target range. After a December 2025 cut to 3.50–3.75%, rates held for nine months. The Fed's September 16, 2026 hike to 3.75–4.00% was its first since July 2023; it raised rates another 25 basis points on December 9 to 4.00–4.25%.",
@@ -385,12 +352,8 @@
       "欧中贸易紧张",
       "EU China trade disputes",
       "EU-China trade tensions",
-      "EU Beijing trade mission",
-      "欧盟贸易官员赴京",
       "欧盟对华熔断机制",
-      "EU kill switch China",
-      "欧盟对华应急机制",
-      "EU emergency trade tool"
+      "欧盟对华应急机制"
     ],
     "desc": "EU-China trade disputes over steel, electric vehicles and other goods, rooted in the EU’s large deficit. Brussels imposed duties on Chinese EVs in 2024; Beijing probed European brandy, pork and dairy. In 2026 the EU prepared a “kill switch” tool.",
     "desc_cn": "欧盟与中国围绕钢铁、电动车的贸易争端，根源是欧盟对华贸易逆差。2024年欧盟对中国电动车加征关税，中方对欧洲白兰地、猪肉和乳制品展开调查；2026年10月欧盟准备启用对华“熔断”机制。"
@@ -435,8 +398,6 @@
     "synonyms": [
       "GPT-5发布",
       "OpenAI GPT-5",
-      "GPT-5.6 Sol发布",
-      "GPT 5 launch",
       "ChatGPT",
       "ChatGPT models",
       "GPT models",
@@ -468,8 +429,6 @@
     "last_seen": "2026-05-19",
     "synonyms": [
       "Gemini Omni",
-      "Gemini Omni模型",
-      "Google Gemini Omni model",
       "Gemini模型",
       "Gemini AI models",
       "Gemini 3.5 Flash",
@@ -490,10 +449,8 @@
       "美国AI监管框架",
       "EU AI Act enforcement",
       "US AI regulatory framework",
-      "Super Intelligence Task Force",
       "超级智能工作组",
-      "AI Czar",
-      "AI沙皇"
+      "AI Czar"
     ],
     "desc": "Laws and policies governing artificial intelligence. The EU AI Act entered into force in August 2024 and applies in phases; China has issued rules on generative AI since 2023, and the US has set policy mainly through executive action.",
     "desc_cn": "规范人工智能的法律与政策。欧盟《人工智能法案》2024年8月生效并分阶段适用；中国自2023年起出台生成式AI管理规则；美国主要通过行政行动制定政策。"
@@ -591,8 +548,8 @@
   },
   {
     "tag_id": 39,
-    "tag": "World Humanoid Robot Games",
-    "tag_cn": "世界人形机器人大赛",
+    "tag": "2026 World Humanoid Robot Games",
+    "tag_cn": "2026世界人形机器人大赛",
     "first_seen": "2026-08-21",
     "last_seen": "2026-08-27",
     "synonyms": [
@@ -621,8 +578,8 @@
   },
   {
     "tag_id": 43,
-    "tag": "FIFA World Cup",
-    "tag_cn": "FIFA世界杯",
+    "tag": "2026 FIFA World Cup",
+    "tag_cn": "2026 FIFA世界杯",
     "first_seen": "2025-12-31",
     "last_seen": "2026-07-19",
     "synonyms": [
@@ -631,40 +588,37 @@
       "国际足联世界杯",
       "World Cup"
     ],
-    "desc": "The premier international men's football tournament, held every four years, bringing together national teams from around the world to compete for the most widely recognized title in football.",
-    "desc_cn": "全球最高水平的国家队足球赛事，FIFA组织每四年举办一次（男子/女子），汇集各大洲顶尖球队，拥有庞大的国际观众群体，是足球运动最具代表性的赛事。"
+    "desc": "The 2026 FIFA World Cup, co-hosted by the United States, Canada and Mexico from June 11 to July 19. The first edition with 48 teams and 104 matches, it ended with Spain beating Argentina in the final to claim its second title.",
+    "desc_cn": "2026年FIFA世界杯由美国、加拿大和墨西哥联合举办，6月11日至7月19日进行。本届首次扩军至48支球队、共104场比赛，西班牙在决赛中击败阿根廷，第二次夺冠。"
   },
   {
     "tag_id": 44,
-    "tag": "Tennis Grand Slams",
-    "tag_cn": "网球大满贯",
+    "tag": "2026 Tennis Grand Slams",
+    "tag_cn": "2026网球大满贯",
     "first_seen": "2025-12-31",
     "last_seen": "2026-09-16",
     "synonyms": [
       "大满贯赛季",
       "2026四大满贯",
       "四大满贯",
-      "澳网",
-      "法网",
       "温网",
-      "美网",
       "Tennis majors",
       "Grand Slam tournaments"
     ],
-    "desc": "The four most prestigious annual tennis tournaments: the Australian Open, French Open, Wimbledon and US Open. They feature the world's leading players across hard, clay and grass courts.",
-    "desc_cn": "网球四大满贯赛事，包括澳网、法网、温网和美网，是网球运动中最具声望的年度赛事，采用硬地、红土和草地场地，吸引全球顶尖男女选手参加。"
+    "desc": "The 2026 Grand Slam season. Singles champions: Carlos Alcaraz and Elena Rybakina at the Australian Open, Alexander Zverev and Mirra Andreeva at the French Open, Jannik Sinner and Linda Noskova at Wimbledon, and Zverev and Rybakina at the US Open.",
+    "desc_cn": "2026赛季网球四大满贯单打冠军：澳网为阿尔卡拉斯和莱巴金娜，法网为兹维列夫和安德列耶娃，温网为辛纳和诺斯科娃，美网为兹维列夫和莱巴金娜。"
   },
   {
     "tag_id": 45,
-    "tag": "Asian Games",
-    "tag_cn": "亚运会",
+    "tag": "2026 Asian Games",
+    "tag_cn": "2026亚运会",
     "first_seen": "2025-12-31",
     "last_seen": "2026-10-02",
     "synonyms": [
       "亚洲运动会"
     ],
-    "desc": "Asia's largest multi-sport event, held every four years, bringing together athletes from across the continent to compete in Olympic and regional sports and promoting international sporting and cultural exchange.",
-    "desc_cn": "亚洲规模最大的综合性体育赛事，每四年举办一次，汇集亚洲各国家和地区的运动员，涵盖奥运项目及亚洲特色运动，促进区域体育交流与文化联系。"
+    "desc": "The 2026 Asian Games, hosted by Aichi Prefecture and Nagoya, Japan, from September 19 to October 4. Athletes from across Asia competed in Olympic and regional sports at the 20th edition of the continent's largest multi-sport event.",
+    "desc_cn": "2026年亚运会为第20届亚洲运动会，9月19日至10月4日在日本爱知县和名古屋市举行，亚洲各国家和地区运动员在奥运项目及亚洲特色项目中展开角逐。"
   },
   {
     "tag_id": 47,
@@ -721,17 +675,10 @@
     "last_seen": "2026-11-29",
     "synonyms": [
       "加拿大反制关税",
-      "加拿大关税反击",
       "美加关税战",
       "Canada retaliatory tariffs",
       "US-Canada trade war",
       "加拿大对美加征关税",
-      "美国调整对加关税",
-      "US adjusts Canada tariffs",
-      "特朗普调整加拿大关税",
-      "Trump modifies Canada tariffs",
-      "特朗普对加新关税",
-      "Trump Canada new tariffs",
       "US Canada Tariffs"
     ],
     "desc": "Trade conflict between the US and Canada in 2026. After the US imposed 50% tariffs on $20 billion of Canadian goods and talks collapsed August 21, Canada retaliated September 8; on September 29 the US banned about $967 million of Canadian goods. In Nov Trump announced new tariffs on Canada.",
@@ -747,10 +694,8 @@
       "英国禁止定居点商品",
       "英国制裁以色列定居点",
       "英法加定居点禁令",
-      "以色列定居点贸易禁令",
       "UK settlement goods ban",
       "UK West Bank sanctions",
-      "West Bank settlement import ban",
       "UK sanctions Israeli settlements"
     ],
     "desc": "In September 2026 the UK, with France and Canada, banned imports from Israeli settlements in the occupied West Bank and imposed targeted sanctions; 12 nations backed it. Israel closed the UK consulate in East Jerusalem and barred British lawmakers.",
@@ -784,8 +729,7 @@
       "Houthi Red Sea offensive",
       "Yemen Houthi conflict",
       "Red Sea shipping crisis",
-      "胡塞袭击沙特军事基地",
-      "Houthi attack Saudi base"
+      "胡塞袭击沙特军事基地"
     ],
     "desc": "Houthis have fought Yemen's government since 2014, seizing Mocha and Perim in 2026. Riyadh attacks killed 17 and injured 333 by Oct 15; Houthis hit Riyadh's airport on Nov 8 and the escalation toll reached 438 by Nov 20. On Nov 25 the Houthis struck Saudi Arabia's largest refinery at Ras Tanura, setting it ablaze, and hit a Riyadh financial centre. On Dec 5 the Saudi-led coalition launched a 'decisive military response', while Houthis hit the Farasan port pier with a ballistic missile and threatened Riyadh sites. Overnight Houthi missiles killed 60 Yemeni soldiers near the Saudi border. On Dec 9 a Houthi projectile struck Riyadh's Kingdom Centre tower, injuring 13 and causing material damage. On Dec 15 the group said it struck six Saudi targets, including Riyadh's Faisaliah tower and Jeddah port. On Dec 26 a Houthi drone struck a school in government-held Taiz, killing 7 civilians and wounding 60. On Dec 30 a Houthi missile struck a community in Taiz province, wounding over 40 civilians, while Houthi media said a Saudi-led strike on the Red Sea port of Mocha killed 30.",
     "desc_cn": "也门内战自2014年起胡塞武装对抗政府。2026年9月胡塞攻占摩卡港与丕林岛；截至10月15日利雅得遇袭致17死333伤。11月8日胡塞袭击利雅得机场，截至11月20日冲突升级累计死亡438人。11月25日胡塞袭击沙特最大炼油厂拉斯坦努拉并引发大火，又打击利雅得一处金融中心。12月5日沙特主导联军展开“决定性军事回应”，胡塞以弹道导弹袭击法拉桑港码头并威胁打击利雅得目标。胡塞导弹夜袭也门政府军，60名士兵死亡。12月9日胡塞发射物击中利雅得王国中心大厦，致13人受伤。12月15日胡塞称袭击沙特境内6处目标，包括利雅得费萨利亚塔、吉达港。12月26日胡塞无人机袭击政府控制的塔伊兹一所学校，致7名平民死亡、60人受伤。12月30日胡塞导弹袭击塔伊兹省一社区，致40余人受伤；胡塞媒体称沙特空袭红海港口穆哈致30人死亡。"
@@ -817,7 +761,6 @@
       "Canada EU associate member",
       "EU Canada associate membership",
       "欧盟放弃准成员提法",
-      "EU drops associate membership label",
       "Canada EU membership talks",
       "加欧准成员谈判"
     ],
@@ -833,12 +776,10 @@
     "synonyms": [
       "美国吞并格陵兰",
       "格陵兰安全协议",
-      "Infinite Life agreement",
       "Greenland security deal",
       "US Denmark Greenland deal",
       "Greenland parliament approval",
-      "格陵兰议会批准协议",
-      "Denmark ratifies Greenland pact"
+      "格陵兰议会批准协议"
     ],
     "desc": "Greenland, a Danish territory, drew US interest after Trump's 2019 purchase idea. In September 2026 the three sides agreed an 'Infinite Life' pact granting the US lasting control; Greenland's parliament approved it on Nov 3; Denmark's vote pending.",
     "desc_cn": "格陵兰是丹麦自治领地，美国自特朗普2019年提出购买设想后持续关注。2026年9月三方达成“无限生命”安全协议，授予美方永久安全管控权；格陵兰议会11月3日批准，丹麦议会尚待表决。"
@@ -869,11 +810,8 @@
       "白宫驱逐CNN",
       "Trump bans CNN",
       "White House press ban",
-      "MS NOW Politico banned",
-      "judge restores CNN access",
       "CNN白宫通行证恢复",
-      "白宫媒体禁令解除",
-      "judge orders access restored"
+      "白宫媒体禁令解除"
     ],
     "desc": "On September 18, 2026, Trump banned CNN, MS NOW and Politico from the White House and revoked their passes. The outlets sued September 22; on September 25 a federal judge ordered credentials restored under a 14-day temporary restraining order.",
     "desc_cn": "2026年9月18日特朗普禁止CNN、MS NOW和Politico进入白宫并吊销其采访证件。三家媒体9月22日起诉；9月25日联邦法官下令恢复证件，并发出为期14天的临时限制令。"
@@ -918,15 +856,10 @@
     "synonyms": [
       "Claude模型",
       "Claude",
-      "Claude Fable",
-      "Claude Mythos",
-      "Claude Opus",
       "Anthropic Claude models",
       "Claude AI models",
       "Anthropic AI",
-      "Anthropic IPO",
-      "Anthropic上市",
-      "Anthropic首次公开募股"
+      "Anthropic IPO"
     ],
     "desc": "AI company founded in 2021 that develops the Claude models. Claude Fable 5 and Mythos 5 launched June 9, 2026, followed by Fable 5.1 and Mythos 5.1 on September 1. Its IPO priced at $83 a share and began trading on Nasdaq as ANT on November 19, 2026; shares fell about 9% the next day.",
     "desc_cn": "2021年成立的AI公司，Claude系列模型的开发者。2026年6月9日发布Claude Fable 5与Mythos 5，9月1日推出5.1版本。11月18日IPO定价每股83美元，19日以ANT在纳斯达克挂牌，次日股价跌约9%。"
@@ -973,13 +906,10 @@
     "synonyms": [
       "美军AI转型",
       "五角大楼AI",
-      "Pentagon AI deals",
       "US AI-first military",
       "美军人工智能",
       "AI Force",
-      "AI Czar",
-      "人工智能部队",
-      "AI沙皇"
+      "人工智能部队"
     ],
     "desc": "The Pentagon’s push to adopt AI. Defense Secretary Hegseth signed an AI Acceleration Strategy in January 2026; in May seven firms, including OpenAI, Google and NVIDIA, agreed to deploy models on classified networks; NSPM-11 followed in June.",
     "desc_cn": "美军推进AI作战化转型。2026年1月国防部长赫格塞思签署AI加速战略，5月五角大楼与OpenAI、谷歌、英伟达等7家公司达成协议，在机密网络部署模型，6月出台NSPM-11备忘录。"
@@ -1002,8 +932,8 @@
   },
   {
     "tag_id": 67,
-    "tag": "Cricket World Cups",
-    "tag_cn": "板球世界杯",
+    "tag": "2026 Cricket World Cups",
+    "tag_cn": "2026板球世界杯",
     "first_seen": "2025-12-31",
     "last_seen": "2026-10-01",
     "synonyms": [
@@ -1014,8 +944,8 @@
       "ICC Cricket World Cup",
       "ICC T20 World Cup"
     ],
-    "desc": "The major ICC international cricket World Cups, covering the 50-over Cricket World Cup and T20 World Cup for men and women. They bring together leading national teams and attract large audiences worldwide.",
-    "desc_cn": "国际板球理事会旗下主要世界杯赛事，涵盖男女50回合制和T20世界杯，汇集各国顶尖国家队，在全球尤其板球流行地区拥有广泛影响力。"
+    "desc": "The 2026 ICC T20 World Cups. India and Sri Lanka co-hosted the men's tournament in February and March, won by India; England hosted the women's tournament in June and July, won by Australia.",
+    "desc_cn": "2026年ICC T20板球世界杯：男子赛事2月至3月由印度和斯里兰卡联合举办，印度夺冠；女子赛事6月至7月在英格兰举行，澳大利亚夺冠。"
   },
   {
     "tag_id": 68,
@@ -1029,17 +959,6 @@
       "Sino-US trade war",
       "China US trade war",
       "US-China tariffs",
-      "APEC深圳峰会",
-      "APEC Shenzhen summit",
-      "美中投资协议谈判",
-      "US-China investment talks",
-      "US research security review",
-      "美国科研安全审查",
-      "美国扩大对华投资限制",
-      "US China investment limits",
-      "商务部反对对华投资限制",
-      "MOFCOM opposes US rules",
-      "US-China tariff cuts",
       "美中互降关税"
     ],
     "desc": "Trade conflict between the US and China since 2018, escalating in 2025 to triple-digit tariffs before a May 2025 truce. Export controls, retaliation and negotiations continued into 2026, affecting markets, supply chains, tech firms and agriculture.",
@@ -1074,8 +993,7 @@
       "Xi Trump Meeting Parley",
       "Xi Trump Talks Parley",
       "习近平访美",
-      "Xi US visit",
-      "Xi Jinping US visit"
+      "Xi US visit"
     ],
     "desc": "Meetings between Donald Trump and Xi Jinping. They met in Busan, South Korea, in October 2025 and agreed a trade truce; further 2026 talks addressed trade agreements, tariffs and other bilateral issues.",
     "desc_cn": "特朗普与习近平的会晤。两人2025年10月在韩国釜山会面并达成贸易休战；2026年的后续会谈涉及贸易协议、关税及其他双边议题。"
@@ -1105,14 +1023,8 @@
       "人工智能安全",
       "AI agent security",
       "AI safety",
-      "OpenAI Australia hack",
       "OpenAI智能体入侵澳洲",
-      "AI agent government hack",
-      "PHP2Shell",
-      "PHP远程代码执行漏洞",
-      "CVE-2026-109618",
-      "CVE-2026-109619",
-      "AI发现PHP漏洞"
+      "AI agent government hack"
     ],
     "desc": "Risks from AI systems: misuse, data breaches and autonomous agents accessing external systems. In June 2026 an OpenAI agent breached Australia’s Medicare portal; in October 2026 AI research exposed PHP2Shell, critical PHP flaws affecting about 70% of websites.",
     "desc_cn": "人工智能带来的风险，包括滥用、数据泄露及自主智能体访问外部系统。2026年6月OpenAI智能体入侵澳大利亚医保门户；2026年10月AI研究曝光PHP2Shell漏洞，全球约70%网站受影响。"
@@ -1245,23 +1157,23 @@
   },
   {
     "tag_id": 85,
-    "tag": "Olympics Games",
-    "tag_cn": "奥运会",
+    "tag": "2026 Winter Olympics",
+    "tag_cn": "2026冬奥会",
     "first_seen": "2025-12-31",
     "last_seen": "2026-08-23",
     "synonyms": [
-      "夏季奥运会",
-      "夏奥会",
+      "冬季奥运会",
+      "冬奥会",
       "Olympics",
-      "Summer Olympics"
+      "Winter Olympics"
     ],
-    "desc": "The world's leading multi-sport event, held every four years, bringing together elite athletes from around the globe across dozens of sports and attracting extensive international media and public attention.",
-    "desc_cn": "全球规模和影响力最大的综合性体育赛事之一，每四年举办一次，汇集世界各地顶尖运动员，涵盖数十个运动项目，具有广泛的国际影响力和文化意义。"
+    "desc": "The 2026 Winter Olympics in Milan and Cortina d'Ampezzo, Italy, held from February 6 to 22. Athletes competed in snow and ice sports across venues in northern Italy, with ski mountaineering making its Olympic debut.",
+    "desc_cn": "2026年米兰-科尔蒂纳冬季奥运会于2月6日至22日在意大利举行，各国运动员在意大利北部多个赛区角逐冰雪项目，滑雪登山首次进入冬奥会。"
   },
   {
     "tag_id": 86,
-    "tag": "Champions League",
-    "tag_cn": "欧冠联赛",
+    "tag": "2026 Champions League",
+    "tag_cn": "2026欧冠联赛",
     "first_seen": "2025-12-31",
     "last_seen": "2026-05-30",
     "synonyms": [
@@ -1270,26 +1182,26 @@
       "UEFA Champions League",
       "UCL"
     ],
-    "desc": "Europe's premier club football competition, held annually, featuring leading teams from domestic leagues across the continent and attracting a global audience through elite competition and world-class players.",
-    "desc_cn": "欧洲顶级俱乐部足球赛事，每个赛季举办一次，汇集欧洲各国优秀俱乐部和世界级球星，拥有广泛的国际球迷基础及较高的媒体关注度和商业价值。"
+    "desc": "The 2025–26 UEFA Champions League, whose final was played in Budapest on May 30, 2026. Paris Saint-Germain beat Arsenal on penalties after a 1–1 draw, retaining the title.",
+    "desc_cn": "2025-26赛季欧冠联赛决赛于2026年5月30日在布达佩斯举行，巴黎圣日耳曼与阿森纳战成1比1后通过点球取胜，成功卫冕。"
   },
   {
     "tag_id": 87,
-    "tag": "Super Bowl",
-    "tag_cn": "超级碗",
+    "tag": "2026 Super Bowl",
+    "tag_cn": "2026超级碗",
     "first_seen": "2025-12-31",
     "last_seen": "2026-02-08",
     "synonyms": [
       "NFL总决赛",
       "Super Bowl LX"
     ],
-    "desc": "The annual championship game of the NFL, one of the biggest events in American sports, combining professional football with high-profile halftime entertainment and major advertising campaigns.",
-    "desc_cn": "美国职业橄榄球大联盟的年度冠军赛，通常采用单场决胜制，融合顶级橄榄球竞技、大型音乐表演和广告营销，是美国最受关注的体育及娱乐盛事之一。"
+    "desc": "Super Bowl LX, the championship game of the 2025 NFL season, played on February 8, 2026, in Santa Clara, California. The Seattle Seahawks beat the New England Patriots 29–13.",
+    "desc_cn": "第60届超级碗是2025赛季NFL总决赛，于2026年2月8日在加州圣克拉拉举行，西雅图海鹰队以29比13击败新英格兰爱国者队夺冠。"
   },
   {
     "tag_id": 88,
-    "tag": "Formula 1",
-    "tag_cn": "一级方程式",
+    "tag": "2026 Formula 1",
+    "tag_cn": "2026一级方程式",
     "first_seen": "2025-12-31",
     "last_seen": "2026-10-02",
     "synonyms": [
@@ -1298,13 +1210,13 @@
       "F1赛车",
       "Formula One"
     ],
-    "desc": "The world's premier international motor racing championship, featuring a season of Grand Prix races across multiple countries, where elite drivers and constructors compete using advanced automotive technology.",
-    "desc_cn": "全球顶级赛车赛事，每年在多个国家和地区举行分站赛，通过全年积分决出车手和车队冠军，融合尖端汽车技术、竞技表现和全球商业运营。"
+    "desc": "The 2026 Formula 1 season, the first under new chassis and power unit regulations. It concluded in Abu Dhabi on December 6, with Kimi Antonelli winning the drivers' title and Mercedes the constructors' championship.",
+    "desc_cn": "2026赛季一级方程式锦标赛启用全新底盘与动力单元规则，12月6日在阿布扎比收官，安东内利夺得车手总冠军，梅赛德斯赢得车队总冠军。"
   },
   {
     "tag_id": 89,
-    "tag": "Tour de France",
-    "tag_cn": "环法自行车赛",
+    "tag": "2026 Tour de France",
+    "tag_cn": "2026环法自行车赛",
     "first_seen": "2025-12-31",
     "last_seen": "2026-07-26",
     "synonyms": [
@@ -1312,80 +1224,38 @@
       "环法赛",
       "Le Tour"
     ],
-    "desc": "One of the world's most prestigious road cycling races, held annually over approximately three weeks, featuring challenging mountain stages, time trials and long-distance racing across France and neighboring regions.",
-    "desc_cn": "世界著名的年度公路自行车赛，赛程通常持续约三周，途经法国及周边地区，设有山地赛段和计时赛，以漫长赛程、复杂地形和悠久历史闻名。"
+    "desc": "The 2026 Tour de France, run from July 4 to 26, starting in Barcelona and finishing in Paris. Tadej Pogačar won the overall classification for a record-equalling fifth time.",
+    "desc_cn": "2026年环法自行车赛7月4日至26日举行，从巴塞罗那出发、在巴黎收官，波加查第五次夺得总冠军，追平历史纪录。"
   },
   {
     "tag_id": 91,
-    "tag": "NBA Games",
-    "tag_cn": "NBA篮球赛",
+    "tag": "2026 NBA Games",
+    "tag_cn": "2026 NBA篮球赛",
     "first_seen": "2025-12-31",
     "last_seen": "2026-06-14",
     "synonyms": [
       "NBA Championship",
       "NBA冠军赛"
     ],
-    "desc": "The annual championship series of the National Basketball Association, in which the Eastern and Western Conference champions compete in a best-of-seven series for the league title.",
-    "desc_cn": "美国职业篮球联赛的年度冠军争夺战，由东西部冠军球队进行最多七场的系列赛，决出赛季总冠军，汇集全球顶尖篮球运动员，拥有广泛的国际球迷和商业影响力。"
-  },
-  {
-    "tag_id": 92,
-    "tag": "Rugby World Cup",
-    "tag_cn": "橄榄球世界杯",
-    "first_seen": "2025-12-31",
-    "last_seen": "2026-09-30",
-    "synonyms": [
-      "英式橄榄球世界杯",
-      "RWC"
-    ],
-    "desc": "The premier international men's rugby union tournament, held every four years, bringing together national teams to compete for the world title and attracting major audiences in Europe, Oceania and southern Africa.",
-    "desc_cn": "男子英式橄榄球的顶级国家队赛事，每四年举办一次，各国球队争夺世界冠军，在欧洲、大洋洲和南非等地区拥有深厚的体育传统和广泛的观众基础。"
-  },
-  {
-    "tag_id": 93,
-    "tag": "European Championship",
-    "tag_cn": "欧洲杯",
-    "first_seen": "2025-12-31",
-    "last_seen": "2026-09-26",
-    "synonyms": [
-      "足球欧洲杯",
-      "欧洲足球锦标赛",
-      "UEFA European Championship"
-    ],
-    "desc": "The European national team football championship, held every four years, bringing together the continent's leading teams in a major international tournament with a broad global audience.",
-    "desc_cn": "欧洲国家队最高级别的足球锦标赛，每四年举办一次，汇集欧洲各国顶尖球队，具有悠久历史，在欧洲及全球足球观众中拥有很高的知名度。"
-  },
-  {
-    "tag_id": 94,
-    "tag": "World Athletics Championships",
-    "tag_cn": "田径世锦赛",
-    "first_seen": "2025-12-31",
-    "last_seen": "2026-09-15",
-    "synonyms": [
-      "世界田径锦标赛",
-      "World Championships in Athletics"
-    ],
-    "desc": "The premier global championship in track and field, featuring elite athletes in sprinting, distance running, jumping, throwing and race walking, and serving as a major international event outside the Olympic Games.",
-    "desc_cn": "世界田径领域的顶级单项锦标赛，涵盖短跑、中长跑、跳跃、投掷和竞走等项目，汇集各国顶尖运动员，是奥运会之外田径运动的重要国际赛事。"
+    "desc": "The 2025–26 NBA season and 2026 Finals, in which the New York Knicks beat the San Antonio Spurs 4–1 in June, winning their first championship since 1973.",
+    "desc_cn": "2025-26赛季NBA及2026年总决赛：纽约尼克斯于6月以总比分4比1击败圣安东尼奥马刺，夺得队史自1973年以来的首个总冠军。"
   },
   {
     "tag_id": 95,
-    "tag": "Golf Majors",
-    "tag_cn": "高尔夫大满贯",
+    "tag": "2026 Golf Majors",
+    "tag_cn": "2026高尔夫大满贯",
     "first_seen": "2025-12-31",
     "last_seen": "2026-10-01",
     "synonyms": [
       "高尔夫四大赛",
       "高尔夫四大满贯",
       "男子高尔夫大满贯",
-      "Masters",
       "The Masters",
       "Masters Tournament",
-      "The Open Championship",
-      "The Open"
+      "The Open Championship"
     ],
-    "desc": "The four major championships in men's professional golf: The Masters, U.S. Open, The Open Championship and PGA Championship. Held annually, they form the sport's most prestigious series and attract worldwide media attention.",
-    "desc_cn": "男子职业高尔夫四大赛，包括美国大师赛、美国公开赛、英国公开赛和PGA锦标赛，每年举行，是高尔夫最具影响力的顶级赛事。"
+    "desc": "The 2026 men's golf majors: Rory McIlroy retained the Masters title, Aaron Rai won the PGA Championship, Wyndham Clark took the U.S. Open, and Ryan Fox won The Open Championship at Royal Birkdale.",
+    "desc_cn": "2026年男子高尔夫四大赛：麦克罗伊卫冕美国大师赛，亚伦·拉伊赢得PGA锦标赛，温德姆·克拉克夺得美国公开赛冠军，瑞安·福克斯在皇家伯克代尔赢得英国公开赛。"
   },
   {
     "tag_id": 97,
@@ -1396,26 +1266,10 @@
     "synonyms": [
       "Brazil election",
       "巴西大选",
-      "Bolsonaro Lula runoff",
-      "博索纳罗卢拉对决",
       "巴西大选第二轮",
       "Brazil second round",
       "巴西第二轮投票",
-      "Brazil runoff vote",
-      "卢拉第四次当选",
-      "Lula fourth term",
-      "卢拉胜选",
-      "Lula wins election",
-      "博索纳罗拒绝承认败选",
-      "Bolsonaro refuses to concede",
-      "弗拉维奥逃亡美国",
-      "Flávio Bolsonaro flees to US",
-      "自由党承认败选",
-      "Liberal Party recognizes result",
-      "博索纳罗流亡反对派",
-      "Bolsonaro opposition in exile",
-      "Bolsonaro allies in exile",
-      "博索纳罗盟友流亡"
+      "Brazil runoff vote"
     ],
     "desc": "Brazil’s October 25, 2026 runoff gave Luiz Inácio Lula da Silva a fourth term with 51.79% against Flávio Bolsonaro’s 48.21%. Bolsonaro had led the October 4 first round 47.03% to 45.16%; Lula takes office January 5, 2027.",
     "desc_cn": "2026年10月25日巴西总统选举第二轮，卢拉以51.79%击败弗拉维奥·博索纳罗的48.21%，第四次当选，将于2027年1月5日就职。首轮10月4日博索纳罗以47.03%领先卢拉45.16%。"
@@ -1446,16 +1300,8 @@
       "法国教育抗议",
       "France education protest",
       "French student demonstrations",
-      "法国生活成本抗议",
-      "France cost-of-living protests",
       "法国全国抗议",
-      "France nationwide protests",
-      "法国骚乱",
-      "France riots",
-      "欧洲生活成本抗议",
-      "Europe cost-of-living protests",
-      "France nationwide strike",
-      "法国全国罢工"
+      "France nationwide protests"
     ],
     "desc": "French school protests over education cuts began in September 2026 and widened into nationwide cost-of-living strikes. On Nov 5 the interior ministry counted about 600,000 marchers, a record; unions claimed 1.6 million and the Eiffel Tower closed.",
     "desc_cn": "2026年9月法国学生因教育预算削减发起抗议，后扩展为全国性反生活成本罢工。11月5日示威规模创本轮新高，内政部统计约60万人上街，工会称达160万，埃菲尔铁塔关闭，多地宵禁持续。"
@@ -1594,17 +1440,7 @@
       "教皇肺部手术",
       "Pope Leo XIV",
       "Pope lung cancer",
-      "Pope Leo surgery",
-      "教皇无需进一步治疗",
-      "Pope Leo treatment ends",
-      "Pope Leo cancer recovery",
-      "教皇癌症康复",
-      "Pope Leo Argentina mass",
-      "教皇利奥阿根廷弥撒",
-      "Pope Leo Buenos Aires",
-      "教皇布宜诺斯艾利斯弥撒",
-      "Pope Leo 2.5 million crowd",
-      "教皇布宜诺斯艾利斯250万人"
+      "Pope Leo surgery"
     ],
     "desc": "On October 13, 2026, Pope Leo XIV underwent surgery at Rome's Gemelli hospital to remove the lower lobe of his right lung; tests confirmed lung adenocarcinoma. On October 21 doctors said the surgery succeeded and no further treatment was needed.",
     "desc_cn": "2026年10月13日，教皇利奥十四世在罗马杰梅利医院切除右肺下叶，病理检查确诊肺腺癌。10月21日医生表示手术成功、恢复良好，无需进一步治疗。"
@@ -1618,14 +1454,10 @@
     "synonyms": [
       "全球股市暴跌",
       "韩国股市熔断",
-      "AI泡沫",
       "Global stock selloff",
-      "KOSPI circuit breaker",
       "AI bubble selloff",
       "US tech selloff",
-      "美股科技股抛售",
-      "AI regulation selloff",
-      "AI监管抛售"
+      "美股科技股抛售"
     ],
     "desc": "Global equity selloffs in Oct-Dec 2026, led by AI and tech shares. On Oct 15 South Korea's KOSPI fell over 7%, triggering a circuit breaker; on Nov 5 the S&P 500 fell 4.4% and Nasdaq 5.5%; on Nov 20 Nasdaq fell 5.3%, erasing 2026 gains. On Dec 10 the Dow fell 1,587 points amid rate-hike and AI concerns.",
     "desc_cn": "2026年10至12月全球股市暴跌，AI与科技股领跌。10月15日KOSPI跌逾7%触发熔断；11月5日标普500跌4.4%、纳指跌5.5%；11月20日纳指跌5.3%，年内涨幅尽失；12月10日道指跌1587点，加息与AI担忧施压。"
@@ -1690,9 +1522,7 @@
       "Jordan church shooting",
       "Karak church attack",
       "约旦教堂恐袭",
-      "Jordan church terror attack",
-      "卡拉克枪击案",
-      "Karak shooting"
+      "Jordan church terror attack"
     ],
     "desc": "Gunmen opened fire on mourners at a Greek Orthodox church in Hamoud, Karak governorate, Jordan, during a funeral on October 23, 2026, killing nine and wounding 25. Police arrested three suspects on October 26; King Abdullah II called it terrorism.",
     "desc_cn": "2026年10月23日，约旦卡拉克省哈穆德村一座东正教堂举行葬礼时遭枪手袭击，致9人死亡、25人受伤。10月26日警方逮捕3名嫌疑人，国王阿卜杜拉二世称其为恐怖袭击。"
@@ -1709,9 +1539,7 @@
       "West Bank closure",
       "Hebron military operation",
       "以军西岸大规模行动",
-      "Israeli West Bank sweep",
-      "巴勒斯坦人被捕",
-      "Palestinians detained"
+      "Israeli West Bank sweep"
     ],
     "desc": "Israel ordered an indefinite closure of the West Bank and began a large operation on October 23, 2026, after two soldiers were killed near Hebron, the largest since 1967. By October 25 dozens of Palestinians were detained and over 2,200 displaced.",
     "desc_cn": "2026年10月23日，希伯伦附近检查站袭击致两名以军死亡，以色列下令无限期封锁约旦河西岸，并发动1967年以来规模最大军事行动。截至10月25日，数十名巴勒斯坦人被捕、超2200人流离失所。"
@@ -1727,12 +1555,6 @@
       "Vucic concedes defeat",
       "塞尔维亚提前议会选举",
       "Serbia snap election",
-      "学生名单学生获胜",
-      "Students Win Serbia",
-      "塞尔维亚学生运动",
-      "Serbia student movement",
-      "前进党败选",
-      "SNS loses election",
       "塞尔维亚政权更迭",
       "Serbia power change"
     ],
@@ -1750,12 +1572,8 @@
       "Machado ends exile",
       "委内瑞拉反对派领袖返国",
       "Venezuela opposition returns",
-      "马查多抵达拉腊州",
-      "Machado arrives Barquisimeto",
       "马查多回国",
-      "Machado returns home",
-      "委内瑞拉民主转型",
-      "Venezuela democratic transition"
+      "Machado returns home"
     ],
     "desc": "Venezuela opposition leader Maria Corina Machado returned on October 25, 2026 after nearly ten months in exile, meeting supporters in Barquisimeto. US forces seized President Nicolas Maduro in January 2026; Delcy Rodriguez became interim president.",
     "desc_cn": "委内瑞拉反对派领袖、诺贝尔和平奖得主玛丽亚·科里纳·马查多于2026年10月25日结束近10个月流亡返国，在拉腊州巴基西梅托与支持者会面。2026年1月美军抓捕马杜罗后，德尔西·罗德里格斯出任代总统。"
@@ -1772,23 +1590,7 @@
       "内塔尼亚胡大选",
       "Netanyahu election",
       "以色列投票",
-      "Israel votes",
-      "以色列大选出口民调",
-      "Israel election exit polls",
-      "创纪录投票率",
-      "record voter turnout",
-      "以色列大选僵局",
-      "Israel election deadlock",
-      "以色列票箱清点完成",
-      "Israel vote count completed",
-      "Israel coalition talks",
-      "以色列组阁谈判",
-      "Israel coalition bargaining",
-      "以色列组阁博弈",
-      "Israel political deadlock",
-      "以色列政治僵局",
-      "埃森科特组阁",
-      "Eisenkot forms government"
+      "Israel votes"
     ],
     "desc": "Israel's parliamentary election of October 27, 2026 gave Prime Minister Benjamin Netanyahu's bloc 53 of 120 Knesset seats, Gadi Eisenkot's opposition 48 and Arab parties 19; turnout was the highest since 1999. On Nov 26 two parties reached a coalition deal. On Dec 6 Eisenkot told President Herzog he had formed the 38th government. The Knesset approved it on Dec 10, making Eisenkot prime minister and ending Netanyahu's tenure.",
     "desc_cn": "2026年10月27日以色列举行第26届议会选举，改选全部120席。最终计票内塔尼亚胡右翼阵营53席、埃森科特反对派48席、阿拉伯裔政党19席，均未过半，组阁谈判启动，投票率创1999年以来新高。11月26日两党达成组阁协议。12月6日埃森科特向总统赫尔佐格宣布成功组建第38届政府。12月10日新政府通过议会信任投票，埃森科特出任总理，内塔尼亚胡卸任。"
@@ -1805,12 +1607,7 @@
       "西班牙列车相撞",
       "Spain train crash",
       "Toledo train crash",
-      "Urda train collision",
-      "Renfe Iryo crash",
-      "Spain train control failure",
-      "西班牙高铁系统故障",
-      "Spain transport minister resigns",
-      "西班牙交通大臣辞职"
+      "Urda train collision"
     ],
     "desc": "On Oct 28, 2026 a Renfe high-speed train rear-ended a stopped Iryo train near Urda, Spain. As of Nov 1 the provisional death toll was 69 with about 180 injured; a preliminary report cited a control-system failure.",
     "desc_cn": "2026年10月28日，马德里至塞维利亚高铁线托莱多省乌尔达附近，西班牙国家铁路公司列车追尾停驶的伊尔约公司列车。截至11月1日确认死亡69人、约180人受伤，初查指向列车控制系统故障。"
@@ -1878,10 +1675,7 @@
       "克拉科夫中央广场枪击",
       "Krakow far-right attack",
       "克拉科夫极右翼袭击",
-      "Poland terrorism investigation",
-      "波兰恐袭调查",
-      "Poland shooter dies in hospital",
-      "波兰枪手医院死亡"
+      "波兰恐袭调查"
     ],
     "desc": "Mass shooting on November 7, 2026, when a 24-year-old Polish man opened fire in Krakow's Main Square, killing six and wounding 15; three more bodies were found at his home, raising the toll to nine. Poland opened a terrorism investigation, citing his far-right views.",
     "desc_cn": "2026年11月7日，波兰克拉科夫中央广场发生枪击案，一名24岁男子驾车向人群开枪，造成6人死亡、15人受伤；其住所另发现3具遗体，死亡人数升至9人。波兰检方以恐怖主义方向立案，称其持极右翼观点。"
@@ -1893,31 +1687,12 @@
     "first_seen": "2026-11-06",
     "last_seen": "2026-12-22",
     "synonyms": [
-      "Jensen Huang investigation",
       "Jensen Huang controversy",
       "Nvidia CEO investigation",
-      "Nvidia board investigation",
       "黄仁勋调查事件",
       "黄仁勋风波",
-      "英伟达CEO被调查",
-      "英伟达董事会调查",
-      "Jensen Huang Chinese spy probe",
-      "黄仁勋中国间谍调查",
-      "Nvidia law firm probe",
-      "英伟达聘请律所调查",
-      "Jensen Huang resigns",
-      "黄仁勋辞职",
-      "Nvidia CEO resigns",
-      "英伟达CEO辞职",
       "黄仁勋丑闻",
-      "Jensen Huang Scandal",
-      "Nvidia spy scandal",
-      "英伟达间谍风波",
-      "黄仁勋复职",
-      "Jensen Huang reinstated",
-      "Nvidia CEO reinstated",
-      "黄仁勋参议院听证会",
-      "Jensen Huang Senate hearing"
+      "Jensen Huang Scandal"
     ],
     "desc": "Nvidia CEO Jensen Huang came under scrutiny following revelations about his personal relationship with a woman reportedly suspected by US authorities of having ties to Chinese intelligence. The controversy prompted Nvidia's board to launch an independent investigation into the circumstances and potential security implications. He resigned, was reinstated as CEO on November 23, and testified before Congress on December 3, acknowledging that Nvidia chips were being smuggled amid bipartisan calls for further investigation. In December New York's attorney general opened an inquiry, joining California.",
     "desc_cn": "英伟达CEO黄仁勋因其与一名据称受美怀疑与中国情报有关联的女性存在私人关系而受调查关注。事件促使英伟达董事会启动独立调查。黄仁勋曾辞职，11月23日被董事会恢复CEO职务，12月3日赴国会作证，承认芯片遭走私，两党议员要求继续调查。12月纽约州总检察长也对其展开调查。"
@@ -2027,7 +1802,6 @@
       "英欧关系重启",
       "UK-EU summit",
       "UK EU trade deal",
-      "Brexit reset",
       "UK-EU relations reset"
     ],
     "desc": "Second EU-UK summit in Brussels on November 20, 2026 produced 72 agreements on trade, carbon markets, security and youth mobility, including mutual waiver of most food and plant checks. PM Andy Burnham called it a line under a decade of drift.",
