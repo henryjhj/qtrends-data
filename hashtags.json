@@ -4,7 +4,7 @@
     "tag": "Russia Ukraine War",
     "tag_cn": "俄乌战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "俄乌冲突",
       "俄乌军事冲突",
@@ -21,7 +21,7 @@
     "tag": "Israel Gaza War",
     "tag_cn": "加沙战争",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "加沙冲突",
       "以哈战争",
@@ -30,15 +30,15 @@
       "加沙空袭",
       "Gaza air strikes"
     ],
-    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza's health ministry recorded 75,002 dead and 176,817 wounded by December 29, 2026; a UN inquiry found genocide ongoing.",
-    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月29日加沙累计死亡75002人、受伤176817人；联合国调查委员会称加沙种族灭绝仍在持续。"
+    "desc": "War begun October 7, 2023, when Hamas-led militants attacked Israel, killing about 1,200 and taking 251 hostages. A US-brokered ceasefire took effect October 10, 2025. Gaza's health ministry recorded 75,009 dead and 176,849 wounded by December 31, 2026; a UN inquiry found genocide ongoing.",
+    "desc_cn": "2023年10月7日哈马斯武装袭击以色列，约1200人死亡、251人被劫持，以军随即对加沙大规模军事行动。2025年10月10日美国斡旋停火生效。截至2026年12月31日加沙累计死亡75009人、受伤176849人；联合国调查委员会称加沙种族灭绝仍在持续。"
   },
   {
     "tag_id": 3,
     "tag": "Sudan Civil War",
     "tag_cn": "苏丹内战",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-27",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "苏丹冲突",
       "苏丹武装冲突",
@@ -53,7 +53,7 @@
     "tag": "US Iran War",
     "tag_cn": "美伊战争",
     "first_seen": "2026-02-28",
-    "last_seen": "2026-12-27",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "美伊冲突",
       "美以伊战争",
@@ -62,8 +62,8 @@
       "US-Israel-Iran war",
       "Iran US Conflict"
     ],
-    "desc": "War begun February 28, 2026, when the US and Israel struck Iran. A Pakistan-brokered ceasefire began April 7–8; a US-Iran memorandum followed June 17. Fighting resumed in July; 81 US aircraft were lost or damaged by October 5. After a two-month lull, Iran struck Bahrain and the US hit an Iranian missile site Nov 17. Nov 22 Iran fired in Jordan; Netanyahu eyed unilateral strike. On Nov 27 Israel struck an Iranian airport, alleging chemical weapons. On Dec 1 Trump said the US no longer intends to reach a deal with Iran. On Dec 22–23 he and new Israeli PM Gadi Eisenkot ruled out immediate new strikes.",
-    "desc_cn": "2026年2月28日美以打击伊朗，伊朗在中东多地反击。4月7日至8日巴基斯坦斡旋停火，6月17日美伊签署谅解备忘录，7月战事重燃。截至10月5日美报告81架军机受损或被毁；11月17日伊朗再袭巴林，美军打击伊朗导弹阵地。 11月伊朗袭约旦；内塔尼亚胡考虑单独袭击。12月1日特朗普称无意与伊达成协议；12月下旬他与以新总理艾森科特会晤，称暂无对伊军事行动计划。"
+    "desc": "War begun February 28, 2026, when the US and Israel struck Iran. A Pakistan-brokered ceasefire began April 7–8; a US-Iran memorandum followed June 17. Fighting resumed in July; 81 US aircraft were lost or damaged by October 5. After a two-month lull, Iran struck Bahrain and the US hit an Iranian missile site Nov 17. Nov 22 Iran fired in Jordan; Netanyahu eyed unilateral strike. On Nov 27 Israel struck an Iranian airport, alleging chemical weapons. On Dec 1 Trump said the US no longer intends to reach a deal with Iran. On Dec 22–23 he and new Israeli PM Gadi Eisenkot ruled out immediate new strikes; on Dec 30–31 he weighed resuming them and Tehran said it was ready for war.",
+    "desc_cn": "2026年2月28日美以打击伊朗，伊朗在中东多地反击。4月7日至8日巴基斯坦斡旋停火，6月17日美伊签署谅解备忘录，7月战事重燃。截至10月5日美报告81架军机受损或被毁；11月17日伊朗再袭巴林，美军打击伊朗导弹阵地。 11月伊朗袭约旦；内塔尼亚胡考虑单独袭击。12月1日特朗普称无意与伊达成协议；12月下旬他与以新总理艾森科特会晤，但12月30日至31日又议恢复打击，伊朗称已备战。"
   },
   {
     "tag_id": 5,
@@ -138,7 +138,7 @@
     "tag": "Israel Lebanon Strikes",
     "tag_cn": "以黎冲突",
     "first_seen": "2025-12-31",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "以黎战争",
       "以色列黎巴嫩冲突",
@@ -1989,7 +1989,7 @@
     "tag": "US AI Chip Curbs",
     "tag_cn": "美国AI芯片管制",
     "first_seen": "2026-12-22",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "Export Controls Modernization Act",
       "US chip export controls",
@@ -2022,7 +2022,7 @@
     "tag": "US Cuba Military Threat",
     "tag_cn": "美国古巴军事危机",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "synonyms": [
       "US Cuba crisis",
       "Cuba military intervention",
@@ -2049,5 +2049,22 @@
     ],
     "desc": "On 20 December 2026 gunmen stormed a Catholic chapel at Manlia, Niassa Province, Mozambique, during prayers, killing two people and abducting 34 men whose beheaded bodies were found by 27 December. The Bishop of Lichinga said others were seized and the toll would rise. No group claimed it; Islamist insurgents have fought in the region since 2017.",
     "desc_cn": "2026年12月20日，武装分子在莫桑比克北部尼亚萨省尼佩佩地区曼利亚村一座天主教堂祈祷时发动袭击，枪杀2人并掳走34名男子，其遗体于12月27日被发现时已被斩首。利欣加主教称仍有多人被掳，死亡人数可能上升。尚无组织宣称负责；该地区自2017年起受伊斯兰极端武装叛乱影响。"
+  },
+  {
+    "tag_id": 159,
+    "tag": "US Chinese Vehicle Ban",
+    "tag_cn": "美国禁售中国汽车",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "synonyms": [
+      "Connected Vehicle Security Act",
+      "美国禁止中国汽车",
+      "Chinese vehicle ban",
+      "美国封杀中国车",
+      "H.R. 8730",
+      "Chinese car ban"
+    ],
+    "desc": "US law barring vehicles tied to China, Russia, Iran and North Korea, and related software, from the US market. The Connected Vehicle Security Act (H.R. 8730) passed with bipartisan backing and was signed by Trump on Dec 30, 2026, codifying a Biden-era rule. It runs at least 15 years, renewable in five-year steps; Beijing called it protectionism.",
+    "desc_cn": "美国法律，禁止与中国、俄罗斯、伊朗、朝鲜关联的车辆及相关软硬件进入美国市场，并禁止其在美生产销售。依据《互联车辆安全法》（H.R.8730），获两党支持，特朗普于2026年12月30日签署，将拜登时期规定法典化。有效期至少15年，可按五年续期；中方斥其为保护主义。"
   }
 ]
