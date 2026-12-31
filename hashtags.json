@@ -548,7 +548,7 @@
   },
   {
     "tag_id": 39,
-    "tag": "2026 World Humanoid Robot Games",
+    "tag": "2026 World Humanoid Games",
     "tag_cn": "2026世界人形机器人大赛",
     "first_seen": "2026-08-21",
     "last_seen": "2026-08-27",
@@ -1154,21 +1154,6 @@
     ],
     "desc": "On September 30, 2026, flydubai flight FZ1073 from Dubai to Tel Aviv diverted to Tabuk, Saudi Arabia, after the co-pilot, an Omani national, stabbed the captain and tried to crash the plane. Passengers and crew subdued him; all 174 on board survived.",
     "desc_cn": "2026年9月30日迪拜航空FZ1073从迪拜飞往特拉维夫途中，阿曼籍副驾驶刺伤机长并企图坠机，被乘客和机组制服，飞机备降沙特塔布克，174人全部生还。"
-  },
-  {
-    "tag_id": 85,
-    "tag": "2026 Winter Olympics",
-    "tag_cn": "2026冬奥会",
-    "first_seen": "2025-12-31",
-    "last_seen": "2026-08-23",
-    "synonyms": [
-      "冬季奥运会",
-      "冬奥会",
-      "Olympics",
-      "Winter Olympics"
-    ],
-    "desc": "The 2026 Winter Olympics in Milan and Cortina d'Ampezzo, Italy, held from February 6 to 22. Athletes competed in snow and ice sports across venues in northern Italy, with ski mountaineering making its Olympic debut.",
-    "desc_cn": "2026年米兰-科尔蒂纳冬季奥运会于2月6日至22日在意大利举行，各国运动员在意大利北部多个赛区角逐冰雪项目，滑雪登山首次进入冬奥会。"
   },
   {
     "tag_id": 86,
